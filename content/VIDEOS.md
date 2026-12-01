@@ -1,11 +1,11 @@
 # GitHub Copilot Video Library
 
-> **Last Updated**: November 20, 2026
+> **Last Updated**: December 01, 2026
 
 > **📊 Library Stats**
-> - 📚 **204** total videos
-> - 🆕 **10** new this month
-> - 📂 **Categories**: Agents (4), Features & Updates (2), Getting Started (2), Tutorials (2)
+> - 📚 **203** total videos
+> - 🆕 **9** new this month
+> - 📂 **Categories**: Other (2), Tutorials (2), Getting Started (4), Features & Updates (1)
 
 ---
 
@@ -13,114 +13,113 @@
 
 - [🆕 Recent Uploads](#recent-uploads-last-30-days)
 - [📂 Browse by Category](#browse-by-category)
-  - [Getting Started](#getting-started) (2)
-  - [Features & Updates](#features--updates) (2)
+  - [Getting Started](#getting-started) (4)
+  - [Features & Updates](#features--updates) (1)
   - [Tutorials](#tutorials) (2)
-  - [Agents](#agents) (4)
+  - [Other](#other) (2)
 
 ---
 
 ## Recent Uploads (Last 30 Days)
 
-*10 videos published in the last 30 days*
+*9 videos published in the last 30 days*
 
-### [How we optimize GitHub Copilot for every new model](https://www.youtube.com/watch?v=JSC8eVojIWY)
+### ["AI code has a smell to it": Char Stiles on LLMs and creative coding](https://www.youtube.com/shorts/gOMIygEIXOw)
 
-**Published**: Nov 18, 2026 | **Channel**: GitHub
+**Published**: Nov 30, 2026 | **Channel**: GitHub
 
-How do you ship a coding agent that works smoothly across OpenAI, Claude, Gemini, and whatever model drops next week? You build a harness. In this GitHub Universe 2026 session, Julia Kasper from Microsoft shares the evaluation framework the GitHub Copilot team uses to continuously test, measure, and...
+Why does computational artist Char Stiles keep AI away from the code behind her live music and visuals? In this clip from The GitHub Podcast, Char explains why large language models act as "averager machines" that predict the most typical next step, creating homogenization that strips away artistic ...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=JSC8eVojIWY)
-
----
-
-### [Stop manually picking AI models: how GitHub Copilot Fusion works](https://www.youtube.com/watch?v=9UMpD5QMU-c)
-
-**Published**: Nov 17, 2026 | **Channel**: GitHub
-
-Learn what GitHub Copilot Fusion is and how it removes the guesswork of choosing between models from the leading providers. Select Standard, High, or Max effort levels, and Copilot Fusion automatically determines whether to route your prompt to a single model or combine multiple models, balancing qu...
-
-[Watch on YouTube →](https://www.youtube.com/watch?v=9UMpD5QMU-c)
+[Watch on YouTube →](https://www.youtube.com/shorts/gOMIygEIXOw)
 
 ---
 
-### [How Marks & Spencer uses GitHub Copilot to scale retail engineering](https://www.youtube.com/watch?v=y8QtW6Qd1J8)
+### [Security in 60 Seconds: AI and Your Dependencies](https://www.youtube.com/shorts/3shsewMwDV0)
 
-**Published**: Nov 17, 2026 | **Channel**: GitHub
+**Published**: Nov 28, 2026 | **Channel**: GitHub
 
-Marks & Spencer (M&amp;S) is a leading UK retailer with more than 1,000 stores across 70 global markets. As the business scales its food, fashion, and beauty operations, engineering teams rely on GitHub Copilot and agentic workflows to accelerate software delivery across the entire development lifec...
+AI helps you build fast, but it doesn't just write code. It also picks packages, and every package joins your supply chain. In this Security in 60 Seconds short, Carlin Cherry explains how to treat AI-picked packages like any new dependency: check that they're real, who maintains them, which version...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=y8QtW6Qd1J8)
-
----
-
-### [The unexpected reason Nvidia is trending on GitHub](https://www.youtube.com/shorts/W9-Y00v5C3I)
-
-**Published**: Nov 16, 2026 | **Channel**: GitHub
-
-Nvidia recently started trending on GitHub, and it has nothing to do with leadership changes. In this episode of The Download, discover why Nvidia's open-source Auto-Ontology repository surged by 8,000 stars in just a few days to become one of the most popular projects on GitHub. Learn how Auto-Onto...
-
-[Watch on YouTube →](https://www.youtube.com/shorts/W9-Y00v5C3I)
+[Watch on YouTube →](https://www.youtube.com/shorts/3shsewMwDV0)
 
 ---
 
-### [How GitHub secures open source](https://www.youtube.com/watch?v=cXKiMB4s1Q8)
+### [Is AI creating a cybersecurity crisis or giving defenders the edge?](https://www.youtube.com/watch?v=wfc5iETZFnQ)
 
-**Published**: Nov 16, 2026 | **Channel**: GitHub
+**Published**: Nov 26, 2026 | **Channel**: GitHub
 
-For the past six years, the GitHub Security Lab has worked to secure the open source ecosystem, surfacing practical principles that protect modern software supply chains. In this GitHub Universe 2026 session, Bas Alberts and Xavier René-Corail share what succeeded, what didn't, and why keeping secur...
+More code. More vulnerabilities. Faster exploits. Is AI creating a cybersecurity crisis, or giving defenders the advantage? At GitHub Universe 2026, GitHub's Marcelo Oliveira and Latio's James Berthoty unpack the AI "vulnpocalypse" and discuss how AI-powered security can help organizations prevent, ...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=cXKiMB4s1Q8)
-
----
-
-### [The hidden security risk of running AI agents without boundaries](https://www.youtube.com/shorts/QfMPlcz9AdI)
-
-**Published**: Nov 15, 2026 | **Channel**: GitHub
-
-When executive pressure to adopt AI meets everyday workplace tools, security boundaries are often the first thing to disappear. In this clip from our interview with cybersecurity researcher Niels Provos, learn why installing autonomous AI agents with unrestricted access to your email, calendar, and ...
-
-[Watch on YouTube →](https://www.youtube.com/shorts/QfMPlcz9AdI)
+[Watch on YouTube →](https://www.youtube.com/watch?v=wfc5iETZFnQ)
 
 ---
 
-### [Four days, zero lines: the AI force multiplier with GitHub Copilot](https://www.youtube.com/watch?v=ldhFlABY9Rs)
+### [From algoraves to quantum computing: creative coding with Char Stiles | S02E08 | The GitHub Podcast](https://www.youtube.com/watch?v=L9YOFAglB04)
 
-**Published**: Nov 15, 2026 | **Channel**: GitHub
+**Published**: Nov 25, 2026 | **Channel**: GitHub
 
-How do you clear a massive governance backlog without destroying developer velocity? In just four days, Jeff Doolittle of Trimble used GitHub Copilot to build an automated system and rapidly clear the backlog without manually writing a single line of code. In this GitHub Universe 2026 session, you’l...
+In this episode of The GitHub Podcast Season 2, Cassidy Williams and GPS are joined by Char Stiles, a computational artist, software developer, and educator who performs live-coded music and visuals at algoraves. Char explains what live coding actually is, why she leaned into the fear of people watc...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=ldhFlABY9Rs)
-
----
-
-### [The view from the labs: What's next for AI-assisted development](https://www.youtube.com/watch?v=eYPxL3pTylk)
-
-**Published**: Nov 14, 2026 | **Channel**: GitHub
-
-The people building frontier AI models see early signals about where capabilities are heading and which developer skills and workflows are about to matter most. Recorded live at GitHub Universe 2026, this panel brings together leaders from Anthropic, OpenAI, Google Cloud, and GitHub Copilot for a fo...
-
-[Watch on YouTube →](https://www.youtube.com/watch?v=eYPxL3pTylk)
+[Watch on YouTube →](https://www.youtube.com/watch?v=L9YOFAglB04)
 
 ---
 
-### [LangChain Deep Agents](https://www.youtube.com/watch?v=PkB6_nSI0Hc)
+### [GitHub Copilot Day live: new releases, real workflows, and live coding](https://www.youtube.com/watch?v=BGAVxG5_ybs)
 
-**Published**: Nov 14, 2026 | **Channel**: GitHub
+**Published**: Nov 23, 2026 | **Channel**: GitHub
 
-Deep Agents is an open source agent harness — an opinionated agent that runs out of the box. Extend, override, or replace any piece....
+Join us live for hours of GitHub Copilot, from the people building it and the developers putting it to work. 
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=PkB6_nSI0Hc)
+December 15, 8:00 AM Pacific. 
+
+#GitHubCopilot #CopilotDay #GitHub
+
+Stay up-to-date on all things GitHub by subscribing and following us at: 
+
+YouTube: http://bit.ly/subgithub 
+Blog: https:...
+
+[Watch on YouTube →](https://www.youtube.com/watch?v=BGAVxG5_ybs)
 
 ---
 
-### [How a personal AI productivity hack became Slack's internal tool](https://www.youtube.com/watch?v=3Qyd9cIuULA)
+### [Beyond the prompt: building an AI that takes initiative](https://www.youtube.com/watch?v=aLsIaslZ0Ik)
 
-**Published**: Nov 13, 2026 | **Channel**: GitHub
+**Published**: Nov 22, 2026 | **Channel**: GitHub
 
-Frances Coronel, a product engineer at Slack, built a personal AI setup to work faster and shared it in a public channel. Engineers across the company started forking it without being asked. That organic pull grew into Slack's internal AI tool catalog: a single source of truth for Model Context Prot...
+When Cameron Hamilton asked his AI assistant, HALIE, to connect a nursery camera, it turned it into a baby monitor unprompted, and when asked to automate business growth, it suggested meeting customers in person. In this GitHub Universe 2026 session, Cameron Hamilton, Creator of Alliance AI, explore...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=3Qyd9cIuULA)
+[Watch on YouTube →](https://www.youtube.com/watch?v=aLsIaslZ0Ik)
+
+---
+
+### [What open source can teach us about agents in CI/CD](https://www.youtube.com/watch?v=bUhCBYi4dys)
+
+**Published**: Nov 21, 2026 | **Channel**: GitHub
+
+What happens when you build an operating system the way you build an application? In this GitHub Universe 2026 session, Jorge Castro from the CNCF uses Project Bluefin (projectbluefin.io) to demonstrate how container images, GitHub Actions, GitOps, and open source projects unite in a reproducible so...
+
+[Watch on YouTube →](https://www.youtube.com/watch?v=bUhCBYi4dys)
+
+---
+
+### [Open Source Friday Special:  Why GitHub stars don't pay the bills](https://www.youtube.com/watch?v=3PoFLC3mAyM)
+
+**Published**: Nov 21, 2026 | **Channel**: GitHub
+
+This week's Open Source Friday is a special edition: a replay of The GitHub Podcast. Andrea Griffiths and GPS talk with Matt Lavergne (Serena) and Sam Boysel (Linux Foundation), co-authors of the State of Commercial Open Source 2026 report. They cover what the data says about funding open source sta...
+
+[Watch on YouTube →](https://www.youtube.com/watch?v=3PoFLC3mAyM)
+
+---
+
+### [Building domain-specific AI agents for hardware reliability at NVIDIA](https://www.youtube.com/watch?v=M_tzUBAfRP0)
+
+**Published**: Nov 20, 2026 | **Channel**: GitHub
+
+GitHub Copilot catches surface-level issues, but what about hardware-specific constraints, firmware interactions, and system-level failures? In this GitHub Universe 2026 session, Maria Victoria Gromysch, Test Engineer at NVIDIA, shares a practical framework for integrating AI across the full enginee...
+
+[Watch on YouTube →](https://www.youtube.com/watch?v=M_tzUBAfRP0)
 
 ---
 
@@ -133,23 +132,43 @@ Frances Coronel, a product engineer at Slack, built a personal AI setup to work 
 
 **When to watch**: You're exploring Copilot for the first time or onboarding new team members.
 
-### [How GitHub secures open source](https://www.youtube.com/watch?v=cXKiMB4s1Q8)
+### [Is AI creating a cybersecurity crisis or giving defenders the edge?](https://www.youtube.com/watch?v=wfc5iETZFnQ)
 
-**Published**: Nov 16, 2026
+**Published**: Nov 26, 2026
 
-For the past six years, the GitHub Security Lab has worked to secure the open source ecosystem, surfacing practical principles that protect modern software supply chains. In this GitHub Universe 2026 ...
+More code. More vulnerabilities. Faster exploits. Is AI creating a cybersecurity crisis, or giving defenders the advantage? At GitHub Universe 2026, GitHub's Marcelo Oliveira and Latio's James Berthot...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=cXKiMB4s1Q8)
+[Watch on YouTube →](https://www.youtube.com/watch?v=wfc5iETZFnQ)
 
 ---
 
-### [How a personal AI productivity hack became Slack's internal tool](https://www.youtube.com/watch?v=3Qyd9cIuULA)
+### [From algoraves to quantum computing: creative coding with Char Stiles | S02E08 | The GitHub Podcast](https://www.youtube.com/watch?v=L9YOFAglB04)
 
-**Published**: Nov 13, 2026
+**Published**: Nov 25, 2026
 
-Frances Coronel, a product engineer at Slack, built a personal AI setup to work faster and shared it in a public channel. Engineers across the company started forking it without being asked. That orga...
+In this episode of The GitHub Podcast Season 2, Cassidy Williams and GPS are joined by Char Stiles, a computational artist, software developer, and educator who performs live-coded music and visuals a...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=3Qyd9cIuULA)
+[Watch on YouTube →](https://www.youtube.com/watch?v=L9YOFAglB04)
+
+---
+
+### [Beyond the prompt: building an AI that takes initiative](https://www.youtube.com/watch?v=aLsIaslZ0Ik)
+
+**Published**: Nov 22, 2026
+
+When Cameron Hamilton asked his AI assistant, HALIE, to connect a nursery camera, it turned it into a baby monitor unprompted, and when asked to automate business growth, it suggested meeting customer...
+
+[Watch on YouTube →](https://www.youtube.com/watch?v=aLsIaslZ0Ik)
+
+---
+
+### [Building domain-specific AI agents for hardware reliability at NVIDIA](https://www.youtube.com/watch?v=M_tzUBAfRP0)
+
+**Published**: Nov 20, 2026
+
+GitHub Copilot catches surface-level issues, but what about hardware-specific constraints, firmware interactions, and system-level failures? In this GitHub Universe 2026 session, Maria Victoria Gromys...
+
+[Watch on YouTube →](https://www.youtube.com/watch?v=M_tzUBAfRP0)
 
 ---
 
@@ -160,23 +179,19 @@ Frances Coronel, a product engineer at Slack, built a personal AI setup to work 
 
 **When to watch**: You want to stay current with new capabilities and improvements.
 
-### [Stop manually picking AI models: how GitHub Copilot Fusion works](https://www.youtube.com/watch?v=9UMpD5QMU-c)
+### [GitHub Copilot Day live: new releases, real workflows, and live coding](https://www.youtube.com/watch?v=BGAVxG5_ybs)
 
-**Published**: Nov 17, 2026
+**Published**: Nov 23, 2026
 
-Learn what GitHub Copilot Fusion is and how it removes the guesswork of choosing between models from the leading providers. Select Standard, High, or Max effort levels, and Copilot Fusion automaticall...
+Join us live for hours of GitHub Copilot, from the people building it and the developers putting it to work. 
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=9UMpD5QMU-c)
+December 15, 8:00 AM Pacific. 
 
----
+#GitHubCopilot #CopilotDay #GitHub
 
-### [The view from the labs: What's next for AI-assisted development](https://www.youtube.com/watch?v=eYPxL3pTylk)
+Stay up-to-date on al...
 
-**Published**: Nov 14, 2026
-
-The people building frontier AI models see early signals about where capabilities are heading and which developer skills and workflows are about to matter most. Recorded live at GitHub Universe 2026, ...
-
-[Watch on YouTube →](https://www.youtube.com/watch?v=eYPxL3pTylk)
+[Watch on YouTube →](https://www.youtube.com/watch?v=BGAVxG5_ybs)
 
 ---
 
@@ -187,70 +202,50 @@ The people building frontier AI models see early signals about where capabilitie
 
 **When to watch**: You're ready to dive deep into specific features or workflows.
 
-### [The hidden security risk of running AI agents without boundaries](https://www.youtube.com/shorts/QfMPlcz9AdI)
+### [Security in 60 Seconds: AI and Your Dependencies](https://www.youtube.com/shorts/3shsewMwDV0)
 
-**Published**: Nov 15, 2026
+**Published**: Nov 28, 2026
 
-When executive pressure to adopt AI meets everyday workplace tools, security boundaries are often the first thing to disappear. In this clip from our interview with cybersecurity researcher Niels Prov...
+AI helps you build fast, but it doesn't just write code. It also picks packages, and every package joins your supply chain. In this Security in 60 Seconds short, Carlin Cherry explains how to treat AI...
 
-[Watch on YouTube →](https://www.youtube.com/shorts/QfMPlcz9AdI)
-
----
-
-### [Four days, zero lines: the AI force multiplier with GitHub Copilot](https://www.youtube.com/watch?v=ldhFlABY9Rs)
-
-**Published**: Nov 15, 2026
-
-How do you clear a massive governance backlog without destroying developer velocity? In just four days, Jeff Doolittle of Trimble used GitHub Copilot to build an automated system and rapidly clear the...
-
-[Watch on YouTube →](https://www.youtube.com/watch?v=ldhFlABY9Rs)
+[Watch on YouTube →](https://www.youtube.com/shorts/3shsewMwDV0)
 
 ---
 
+### [What open source can teach us about agents in CI/CD](https://www.youtube.com/watch?v=bUhCBYi4dys)
 
-## Agents
+**Published**: Nov 21, 2026
 
-*Explore autonomous coding agents, advanced AI-powered workflows, and agentic capabilities.*
+What happens when you build an operating system the way you build an application? In this GitHub Universe 2026 session, Jorge Castro from the CNCF uses Project Bluefin (projectbluefin.io) to demonstra...
 
-**When to watch**: You're interested in multi-file editing, autonomous task completion, or custom agents.
-
-### [How we optimize GitHub Copilot for every new model](https://www.youtube.com/watch?v=JSC8eVojIWY)
-
-**Published**: Nov 18, 2026
-
-How do you ship a coding agent that works smoothly across OpenAI, Claude, Gemini, and whatever model drops next week? You build a harness. In this GitHub Universe 2026 session, Julia Kasper from Micro...
-
-[Watch on YouTube →](https://www.youtube.com/watch?v=JSC8eVojIWY)
+[Watch on YouTube →](https://www.youtube.com/watch?v=bUhCBYi4dys)
 
 ---
 
-### [How Marks & Spencer uses GitHub Copilot to scale retail engineering](https://www.youtube.com/watch?v=y8QtW6Qd1J8)
 
-**Published**: Nov 17, 2026
+## Other
 
-Marks & Spencer (M&amp;S) is a leading UK retailer with more than 1,000 stores across 70 global markets. As the business scales its food, fashion, and beauty operations, engineering teams rely on GitH...
+*Additional videos that don't fit into other categories.*
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=y8QtW6Qd1J8)
+**When to watch**: You're looking for miscellaneous Copilot content.
 
----
+### ["AI code has a smell to it": Char Stiles on LLMs and creative coding](https://www.youtube.com/shorts/gOMIygEIXOw)
 
-### [The unexpected reason Nvidia is trending on GitHub](https://www.youtube.com/shorts/W9-Y00v5C3I)
+**Published**: Nov 30, 2026
 
-**Published**: Nov 16, 2026
+Why does computational artist Char Stiles keep AI away from the code behind her live music and visuals? In this clip from The GitHub Podcast, Char explains why large language models act as "averager m...
 
-Nvidia recently started trending on GitHub, and it has nothing to do with leadership changes. In this episode of The Download, discover why Nvidia's open-source Auto-Ontology repository surged by 8,00...
-
-[Watch on YouTube →](https://www.youtube.com/shorts/W9-Y00v5C3I)
+[Watch on YouTube →](https://www.youtube.com/shorts/gOMIygEIXOw)
 
 ---
 
-### [LangChain Deep Agents](https://www.youtube.com/watch?v=PkB6_nSI0Hc)
+### [Open Source Friday Special:  Why GitHub stars don't pay the bills](https://www.youtube.com/watch?v=3PoFLC3mAyM)
 
-**Published**: Nov 14, 2026
+**Published**: Nov 21, 2026
 
-Deep Agents is an open source agent harness — an opinionated agent that runs out of the box. Extend, override, or replace any piece....
+This week's Open Source Friday is a special edition: a replay of The GitHub Podcast. Andrea Griffiths and GPS talk with Matt Lavergne (Serena) and Sam Boysel (Linux Foundation), co-authors of the Stat...
 
-[Watch on YouTube →](https://www.youtube.com/watch?v=PkB6_nSI0Hc)
+[Watch on YouTube →](https://www.youtube.com/watch?v=3PoFLC3mAyM)
 
 ---
 

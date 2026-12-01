@@ -1,6 +1,6 @@
 # GitHub Copilot Trainings & Certifications
 
-> **Last Updated**: November 20, 2026
+> **Last Updated**: December 01, 2026
 
 Master GitHub Copilot with these official courses, certifications, and curated learning paths.
 
@@ -56,16 +56,16 @@ Validate your knowledge of GitHub fundamentals, including Copilot usage, collabo
 
 ## Microsoft Learn Modules
 
-### [Introduction to GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/)
+### [GitHub Copilot Fundamentals](https://learn.microsoft.com/en-us/training/paths/copilot/)
 
-**Provider**: Microsoft Learn | **Level**: Beginner
+**Provider**: Microsoft Learn | **Level**: Intermediate
 
-Discover how GitHub Copilot can help you code faster and more efficiently. Learn about AI-powered code suggestions and how to integrate Copilot into your workflow.
+Master the fundamentals of GitHub Copilot. Learn how to write better prompts, use chat features, and leverage AI for testing and documentation.
 
-- **Format**: Self-paced
-- **Duration**: 30 minutes
+- **Format**: Learning Path
+- **Duration**: 2-3 hours
 - **Cost**: Free
-- **Topics**: GitHub Copilot, AI, Code Generation
+- **Topics**: GitHub Copilot, Prompt Engineering, AI Testing, Documentation
 
 ---
 
@@ -82,16 +82,16 @@ Demonstrate your ability to use GitHub Copilot to develop code by creating a con
 
 ---
 
-### [GitHub Copilot Fundamentals](https://learn.microsoft.com/en-us/training/paths/copilot/)
+### [Introduction to GitHub Copilot](https://learn.microsoft.com/en-us/training/modules/introduction-to-github-copilot/)
 
-**Provider**: Microsoft Learn | **Level**: Intermediate
+**Provider**: Microsoft Learn | **Level**: Beginner
 
-Master the fundamentals of GitHub Copilot. Learn how to write better prompts, use chat features, and leverage AI for testing and documentation.
+Discover how GitHub Copilot can help you code faster and more efficiently. Learn about AI-powered code suggestions and how to integrate Copilot into your workflow.
 
-- **Format**: Learning Path
-- **Duration**: 2-3 hours
+- **Format**: Self-paced
+- **Duration**: 30 minutes
 - **Cost**: Free
-- **Topics**: GitHub Copilot, Prompt Engineering, AI Testing, Documentation
+- **Topics**: GitHub Copilot, AI, Code Generation
 
 ---
 

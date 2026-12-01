@@ -2,7 +2,7 @@
 
 > Latest updates from the last 30 days
 
-**Last Updated**: November 20, 2026
+**Last Updated**: December 01, 2026
 
 This page highlights significant Copilot updates from the past 30 days. Content older than 30 days moves to [CHANGELOG.md](CHANGELOG.md).
 
@@ -12,91 +12,93 @@ This page highlights significant Copilot updates from the past 30 days. Content 
 
 *Deprecations and breaking changes from the last 30 days. See [Deprecations & Breaking Changes](DEPRECATIONS.md) for the full list.*
 
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
 - **Nov 12, 2026** - 🗑️ **Retirement/Removal** - [Actions For Arm32 Linux Windows Retirement](https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement)
 
 ---
 
 ## This Week (Last 7 Days)
 
-### [Enterprise Live Migrations from Azure DevOps generally available](https://github.blog/changelog/2026-11-19-enterprise-live-migrations-from-azure-devops-generally-available)
-*Nov 19, 2026*
+### [Automation and more in GitHub Copilot for JetBrains](https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains)
+*Nov 30, 2026*
 
-Enterprise Live Migrations (ELM) from Azure DevOps Services to GitHub Enterprise Cloud with data residency is now generally available. You can move your repositories while your teams keep working, then cut over on your schedule. Manage migrations through the portal or CLI: Choose a guided experience in the Azure DevOps portal or script your migrations with the Azure DevOps CLI.
+This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. In Copilot for JetBrains, you can now create automated tasks and run them on a regular schedule.
 
-### [Improvements on the pull request overview in public preview](https://github.blog/changelog/2026-11-19-improvements-on-the-pull-request-overview-in-public-preview)
-*Nov 19, 2026*
+### [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
+*Nov 30, 2026*
 
-Your feedback has helped improve the new pull request Overview page since its November 5, 2026 public preview. Failed optional checks no longer make mergeable pull requests appear blocked. Previously missing merge requirements now show what needs attention.
+Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app's callback URL includes a fragment, remove it now to avoid disruption.
 
-### [Red Hat Enterprise Linux runner images now generally available](https://github.blog/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available)
-*Nov 19, 2026*
+### [npm batch approval releases for staged packages](https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages)
+*Nov 30, 2026*
 
-Red Hat Enterprise Linux (RHEL) 9 and RHEL 10 images for GitHub-hosted larger runners are now generally available. Originally introduced in public preview in June 2026 in partnership with Red Hat, these images are now fully supported for production workflows in GitHub Actions.
+Instead of approving each version separately, a multi-package monorepo release now requires just one approval, bound to the exact set of packages and versions shown at the time of approval. Previously, staged publishing issued a 2FA challenge per release, so releasing many packages at once meant one challenge per package and version.
 
-### [Connect Supabase, Box, Calendly, and more to Copilot](https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot)
-*Nov 18, 2026*
+### [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+*Nov 30, 2026*
 
-You can now connect eight more services to Copilot using GitHub-verified MCP servers, or connectors, available in public preview. They join more than 25 services you can already connect, like Slack, Figma, and Sentry. To see the full list, open Customize in the Copilot app or browse the Copilot customization page.
+Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can't read every line of that growing volume, so teams are using AI to help. An AI reviewer has to clear a hard bar, though.
 
-### [Gemini 4 Neon in GitHub Copilot](https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot)
-*Nov 18, 2026*
+### [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes)
+*Nov 30, 2026*
 
-Gemini 4 Neon is now generally available in GitHub Copilot. It is designed for agentic coding, multistep tool use, and knowledge work. According to Google, Gemini 4 Neon delivers quality close to Gemini 4 Carbon at a lower token cost per task.
+We've fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring charges after you turned it off or prevent it from running where you turned it on.
 
 ---
 
 ## Last 30 Days
 
-### [Wait for pull request events with GitHub CLI](https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli)
-*Nov 18, 2026*
+### [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
+*Nov 30, 2026*
 
-GitHub CLI now supports GitHub Event Streams. With gh v2.105.0, you and your agents can wait for a pull request to change with a single command instead of polling it in a loop. Run gh event listen with a pull request URL and the events you care about, such as a submitted review.
+As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). This change follows Anthropic's decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker.
 
-### [Customize GitHub Copilot for your team](https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team)
-*Nov 18, 2026*
+### ["AI code has a smell to it": Char Stiles on LLMs and creative coding](https://www.youtube.com/shorts/gOMIygEIXOw)
+*Nov 30, 2026*
 
-You can now share the GitHub Copilot plugins your team relies on without asking every member to repeat the same setup. Team customizations are generally available for organization teams. Team maintainers and organization owners can select approved Agent Plugins as team defaults.
+Why does computational artist Char Stiles keep AI away from the code behind her live music and visuals? In this clip from The GitHub Podcast, Char explains why large language models act as "averager...
 
-### [How we optimize GitHub Copilot for every new model](https://www.youtube.com/watch?v=JSC8eVojIWY)
-*Nov 18, 2026*
+### [Security in 60 Seconds: AI and Your Dependencies](https://www.youtube.com/shorts/3shsewMwDV0)
+*Nov 28, 2026*
 
-How do you ship a coding agent that works smoothly across OpenAI, Claude, Gemini, and whatever model drops next week? You build a harness.
+AI helps you build fast, but it doesn't just write code. It also picks packages, and every package joins your supply chain.
 
-### [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more)
-*Nov 17, 2026*
+### [Is AI creating a cybersecurity crisis or giving defenders the edge?](https://www.youtube.com/watch?v=wfc5iETZFnQ)
+*Nov 26, 2026*
 
-GitHub Copilot code review now helps you catch more issues earlier, with less effort. Adaptive matches review depth to each pull request, so routine changes get a quick pass and risky changes get a deeper look. Reviews can also draw on related repositories and flag exposed secrets before they reach your main branch.
+More code. More vulnerabilities. Faster exploits. Is AI creating a cybersecurity crisis, or giving defenders the advantage?
 
-### [GitHub Copilot Fusion updates: more availability, benchmarks, and models](https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models)
-*Nov 17, 2026*
+### [How to choose the next safe step in application modernization](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/)
+*Nov 25, 2026*
 
-Today, we're expanding GitHub Copilot Fusion with new models, available on more Copilot surfaces, and results on two public Terminal-Bench leaderboards, giving you more ways to use Fusion and compare its performance. Copilot Fusion is coming to more places you use Copilot.
+A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary.
 
-### [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot)
-*Nov 17, 2026*
+### [Copilot code review billing will default to the organization](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)
+*Nov 25, 2026*
 
-The next generation of Microsoft AI (MAI) coding models has arrived in GitHub Copilot. Introducing MAI Code 2 and MAI Code 2 Flash, two new models that represent a major step forward for the MAI-Code family, expanding from lightweight coding assistance to complex, agentic software engineering.
+If you haven't chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, select Member before then. This change applies to organizations and enterprises with Copilot Business or Copilot Enterprise.
 
-### [Monitor GitHub Copilot activity through Microsoft Agent 365](https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365)
-*Nov 17, 2026*
+### [From algoraves to quantum computing: creative coding with Char Stiles | S02E08 | The GitHub Podcast](https://www.youtube.com/watch?v=L9YOFAglB04)
+*Nov 25, 2026*
 
-Enterprises can now stream GitHub Copilot agent activity directly into
-Microsoft Agent 365. This lets you bring audit data from across GitHub Copilot clients into Microsoft's agent control plane, where you can review Copilot activity alongside other AI workloads.
+In this episode of The GitHub Podcast Season 2, Cassidy Williams and GPS are joined by Char Stiles, a computational artist, software developer, and educator who performs live-coded music and visuals...
 
-### [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)
-*Nov 17, 2026*
+### [More predictable notifications on GitHub.com](https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com)
+*Nov 24, 2026*
 
-Models are now good enough to work for hours or even days on their own. You don't have to watch over every thing they do, but you still need to be able to check in, no matter where you are. An agent can't live only inside one application.
+Starting December 1, 2026, we're migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of activity. During the rollout, notifications may behave differently for different users. No action is required, but the changes below may affect how you manage and filter notifications.
 
-### [GitHub Copilot in JetBrains, Ignite releases](https://github.blog/changelog/2026-11-17-github-copilot-in-jetbrains-ignite-releases)
-*Nov 17, 2026*
+### [Code coverage uploads now flag invalid report formats](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats)
+*Nov 23, 2026*
 
-This update brings remote access, on-device voice dictation, and browser use controls to GitHub Copilot for JetBrains. Copilot users in JetBrains IDEs also get context usage shortcuts, historical diffs, simpler follow-up controls, and improvements to chat reliability. Cloud sandbox runs Copilot sessions in an isolated, GitHub-hosted environment instead of on your computer.
+The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn't in a supported format, the upload step fails and the Actions log shows this error:
+ This file is not a Cobertura XML report. Previously, these uploads appeared to succeed, but no coverage showed up on your pull requests.
 
-### [OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available)
-*Nov 17, 2026*
+### [Issue statuses and repository boards are in public preview](https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview)
+*Nov 23, 2026*
 
-OpenAI's GPT-6.2 Astra and GPT-6.2 Sol are now generally available in GitHub Copilot. Both models are designed for agentic coding and code review, with stronger coding judgment than earlier GPT-6 models. In early testing, both caught significantly more real issues in code review than earlier GPT-6 models while using fewer tokens.
+Open or closed doesn't always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what's in flight and what to work on next, then visualize your progress with repository boards. Track progress directly on an issue.
 
 ---
 
