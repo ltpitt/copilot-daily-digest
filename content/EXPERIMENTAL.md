@@ -3,7 +3,7 @@
 > **About GitHub Next**: GitHub's research lab exploring future possibilities.
 > These are experimental prototypes, not production features.
 
-**Last Updated**: November 27, 2026
+**Last Updated**: December 01, 2026
 
 **⚠️ Important**: Projects here are research experiments. Many are discontinued.
 They do not represent official product roadmap.
@@ -30,17 +30,17 @@ Multiplayer collaboration for your whole repo.
 
 → [Explore this experiment](https://githubnext.com/projects/rtgh/)
 
+### [Vitale](https://githubnext.com/projects/vitale/) (Status: Research prototype)
+
+Live notebooks in VS Code for JavaScript/TypeScript, web development, and AI experimentation
+
+→ [Explore this experiment](https://githubnext.com/projects/vitale/)
+
 ### [Incremental CodeQL](https://githubnext.com/projects/incremental-codeql/) (Status: Research prototype)
 
 Faster feedback about security vulnerabilities on your PRs.
 
 → [Explore this experiment](https://githubnext.com/projects/incremental-codeql/)
-
-### [Agentic Workflows](https://githubnext.com/projects/agentic-workflows/) (Status: Research prototype)
-
-Towards Natural-Language Programming for GitHub Actions
-
-→ [Explore this experiment](https://githubnext.com/projects/agentic-workflows/)
 
 ### [SpecLang](https://githubnext.com/projects/speclang/) (Status: Research prototype)
 
@@ -48,23 +48,17 @@ Can we develop software entirely in natural language, and an AI-powered toolchai
 
 → [Explore this experiment](https://githubnext.com/projects/speclang/)
 
-### [Vitale](https://githubnext.com/projects/vitale/) (Status: Research prototype)
-
-Live notebooks in VS Code for JavaScript/TypeScript, web development, and AI experimentation
-
-→ [Explore this experiment](https://githubnext.com/projects/vitale/)
-
-### [Discovery Agent](https://githubnext.com/projects/discovery-agent/) (Status: Research prototype)
-
-Agentic Setup, Build, and Testing of Repositories.
-
-→ [Explore this experiment](https://githubnext.com/projects/discovery-agent/)
-
 ### [Learning Sandbox](https://githubnext.com/projects/learning-sandbox/) (Status: Research prototype)
 
 Can we make it easy and fun to learn as we build? We're exploring ways to create personalized, interactive learning environments that integrate into your daily workflow.
 
 → [Explore this experiment](https://githubnext.com/projects/learning-sandbox/)
+
+### [Agentic Workflows](https://githubnext.com/projects/agentic-workflows/) (Status: Research prototype)
+
+Towards Natural-Language Programming for GitHub Actions
+
+→ [Explore this experiment](https://githubnext.com/projects/agentic-workflows/)
 
 ### [Mosaic](https://githubnext.com/projects/mosaic/) (Status: Research prototype)
 
@@ -72,17 +66,11 @@ Can we derive personalized design systems from sources of inspiration?
 
 → [Explore this experiment](https://githubnext.com/projects/mosaic/)
 
-### [Project Copernicus](https://githubnext.com/projects/copernicus/) (Status: Napkin sketch)
+### [Discovery Agent](https://githubnext.com/projects/discovery-agent/) (Status: Research prototype)
 
-Exploring LLM-powered navigation for your codebase
+Agentic Setup, Build, and Testing of Repositories.
 
-→ [Explore this experiment](https://githubnext.com/projects/copernicus/)
-
-### [Collaborative Workspaces](https://githubnext.com/projects/workspaces/) (Status: Napkin sketch)
-
-As we increasingly work together remotely, how might we unify our workflows to enable remote collaboration for developers? GitHub Next explores what "working together" means, beyond multiple cursors and a shared code editor.
-
-→ [Explore this experiment](https://githubnext.com/projects/workspaces/)
+→ [Explore this experiment](https://githubnext.com/projects/discovery-agent/)
 
 ### [Code Atlas](https://githubnext.com/projects/code-atlas/) (Status: Napkin sketch)
 
@@ -90,25 +78,21 @@ How can we make LLM responses more robust and easier to understand by combining 
 
 → [Explore this experiment](https://githubnext.com/projects/code-atlas/)
 
+### [Collaborative Workspaces](https://githubnext.com/projects/workspaces/) (Status: Napkin sketch)
+
+As we increasingly work together remotely, how might we unify our workflows to enable remote collaboration for developers? GitHub Next explores what "working together" means, beyond multiple cursors and a shared code editor.
+
+→ [Explore this experiment](https://githubnext.com/projects/workspaces/)
+
+### [Project Copernicus](https://githubnext.com/projects/copernicus/) (Status: Napkin sketch)
+
+Exploring LLM-powered navigation for your codebase
+
+→ [Explore this experiment](https://githubnext.com/projects/copernicus/)
+
 ---
 
 ## Product (Graduated from Experiments)
-
-### [Copilot for Docs](https://githubnext.com/projects/copilot-for-docs/)
-
-How would it feel to have an expert on hand at all times? We built a tool that uses relevant information from a project's documentation to answer questions or explain concepts.
-
-This experiment has graduated to a production feature.
-
-→ [Learn more](https://githubnext.com/projects/copilot-for-docs/)
-
-### [React Webview UI Toolkit for VS Code](https://githubnext.com/projects/react-webview-ui-toolkit/)
-
-An ongoing collaboration with Microsoft to bring React to their library Webview UI Toolkit for Visual Studio Code
-
-This experiment has graduated to a production feature.
-
-→ [Learn more](https://githubnext.com/projects/react-webview-ui-toolkit/)
 
 ### [Flat Data](https://githubnext.com/projects/flat-data/)
 
@@ -126,6 +110,22 @@ This experiment has graduated to a production feature.
 
 → [Learn more](https://githubnext.com/projects/copilot-for-pull-requests/)
 
+### [React Webview UI Toolkit for VS Code](https://githubnext.com/projects/react-webview-ui-toolkit/)
+
+An ongoing collaboration with Microsoft to bring React to their library Webview UI Toolkit for Visual Studio Code
+
+This experiment has graduated to a production feature.
+
+→ [Learn more](https://githubnext.com/projects/react-webview-ui-toolkit/)
+
+### [Copilot Next Edit Suggestions](https://githubnext.com/projects/copilot-next-edit-suggestions/)
+
+Can we improve Copilot code completion by suggesting the next logical change, wherever it is in your project?
+
+This experiment has graduated to a production feature.
+
+→ [Learn more](https://githubnext.com/projects/copilot-next-edit-suggestions/)
+
 ### [Copilot Completions in the CLI](https://githubnext.com/projects/copilot-completions-cli/)
 
 Ever having trouble remembering that shell command or this obscure flag? Don't worry: we're building GitHub Copilot assistance right into your terminal
@@ -142,25 +142,17 @@ This experiment has graduated to a production feature.
 
 → [Learn more](https://githubnext.com/projects/github-spark/)
 
-### [Copilot Next Edit Suggestions](https://githubnext.com/projects/copilot-next-edit-suggestions/)
+### [Copilot for Docs](https://githubnext.com/projects/copilot-for-docs/)
 
-Can we improve Copilot code completion by suggesting the next logical change, wherever it is in your project?
+How would it feel to have an expert on hand at all times? We built a tool that uses relevant information from a project's documentation to answer questions or explain concepts.
 
 This experiment has graduated to a production feature.
 
-→ [Learn more](https://githubnext.com/projects/copilot-next-edit-suggestions/)
+→ [Learn more](https://githubnext.com/projects/copilot-for-docs/)
 
 ---
 
 ## Archived Experiments
-
-### [Copilot Workspace](https://githubnext.com/projects/copilot-workspace/)
-
-An agentic dev environment, designed for everyday tasks.
-
-### [GitHub Copilot for *Your* Codebase](https://githubnext.com/projects/copilot-view/)
-
-We want to let Copilot see the code in your entire repo to make suggestions even better.
 
 ### [GitHub Copilot Labs](https://githubnext.com/projects/copilot-labs/)
 
@@ -170,13 +162,21 @@ A VS Code extension for experimental applications of GitHub Copilot.
 
 An exploration of a new category of assists for using natural language in software development.
 
-### [Copilot Voice](https://githubnext.com/projects/copilot-voice/)
-
-Write code without the keyboard. Difficulty typing? Use your voice to code without spelling things out by talking with GitHub Copilot.
-
 ### [Code Brushes](https://githubnext.com/projects/code-brushes/)
 
 Can editing code feel more tactile, like painting with Photoshop brushes? We added a toolbox of brushes to our Visual Studio Code extension that can modify your code.
+
+### [GitHub Copilot for *Your* Codebase](https://githubnext.com/projects/copilot-view/)
+
+We want to let Copilot see the code in your entire repo to make suggestions even better.
+
+### [Copilot Workspace](https://githubnext.com/projects/copilot-workspace/)
+
+An agentic dev environment, designed for everyday tasks.
+
+### [Copilot Voice](https://githubnext.com/projects/copilot-voice/)
+
+Write code without the keyboard. Difficulty typing? Use your voice to code without spelling things out by talking with GitHub Copilot.
 
 ### [GPT-4 with Calc](https://githubnext.com/projects/gpt4-with-calc/)
 
