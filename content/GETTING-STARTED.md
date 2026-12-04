@@ -177,4 +177,4 @@ cursor.execute(query, (user_id,))
 
 ---
 
-_For more tips and updates, see our [blog posts](https://github.blog/tag/copilot/) and [documentation](https://docs.github.com/copilot)._
+_For more tips and updates, see our [blog posts](https://github.blog/tag/github-copilot/) and [documentation](https://docs.github.com/copilot)._
