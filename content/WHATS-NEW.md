@@ -12,9 +12,9 @@ This page highlights significant Copilot updates from the past 30 days. Content 
 
 *Deprecations and breaking changes from the last 30 days. See [Deprecations & Breaking Changes](DEPRECATIONS.md) for the full list.*
 
-- **Nov 30, 2026** - 🚫 **Deprecation** - [Claude Opus 4 8 Fast Deprecated On November 30 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
-- **Nov 30, 2026** - 🚫 **Deprecation** - [Deprecating Redirect Uri Fragments For Oauth And Github Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
-- **Nov 12, 2026** - 🗑️ **Retirement/Removal** - [Actions For Arm32 Linux Windows Retirement](https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement)
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
+- **Nov 12, 2026** - 🗑️ **Retirement/Removal** - [Actions for ARM32 Linux & Windows retirement](https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement)
 
 ---
 
@@ -67,18 +67,17 @@ Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_tar
 ### [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
 *Dec 2, 2026*
 
-Your agent has finished making a change. The tests pass, and the code looks plausible, but you don't have the time to closely review every line. How do you know what you're shipping is secure?
+GitHub outlines how to combine code scanning, Copilot code review, and broader security analysis to assess AI-authored changes. The article follows a change from the agent session through its pull request and the wider codebase, showing how to investigate findings and apply fixes.
 
 ### [Usage reports now include a user ID column](https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/)
 *Dec 2, 2026*
 
-Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for usage that isn't tied to an account. You can use it to:
-Identify usage from deleted accounts, which have an empty username.
+The new `user_id` field helps teams identify usage from deleted accounts, follow users after username changes, and match report rows with audit-log events. It appears in detailed usage, AI usage, and premium request reports, shifting every column after `username` one position to the right. Update scripts to read fields by header instead of fixed column positions.
 
 ### [Per-model token breakdown in the AI usage REST API](https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/)
 *Dec 2, 2026*
 
-You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. They also respect the endpoints' existing filters, such as time period, user, and model. If you already use the enterprise, organization, or user endpoints, the new fields appear in your responses with no changes to permissions.
+The enterprise, organization, and user AI-credit usage endpoints now return per-model input, output, image, and cache token counts. The fields use the same definitions as the AI usage report and respect existing filters, making it easier to build token-level usage dashboards without downloading a report.
 
 ### [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
 *Nov 30, 2026*
@@ -93,12 +92,12 @@ Agents are writing more of our code every day, and every pull request still need
 ### [Automation And More In Github Copilot For Jetbrains](https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains)
 *Nov 30, 2026*
 
-Explore the latest update: Automation And More In Github Copilot For Jetbrains.
+This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. You can now create automated tasks in Copilot for JetBrains and run them on a regular schedule.
 
 ### [Claude Opus 4 8 Fast Deprecated On November 30 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
 *Nov 30, 2026*
 
-Explore the latest update: Claude Opus 4 8 Fast Deprecated On November 30 2026.
+GitHub deprecated Claude Opus 4.8 (fast) across Copilot Chat, inline edits, ask and agent modes, and code completions on November 30, 2026. The change follows Anthropic's decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker.
 
 ---
 
