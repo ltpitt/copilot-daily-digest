@@ -519,9 +519,29 @@
     "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
     "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
     "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-    "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages"
+    "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+    "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+    "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+    "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+    "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+    "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+    "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+    "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+    "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+    "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
   ],
-  "last_updated": "2026-12-01T13:45:38.409983+00:00",
+  "last_updated": "2026-12-04T07:09:35.848801+00:00",
   "version": "1.0.0",
   "content_hashes": {
     "docs/copilot-overview.md": "4225cfd2bffa761176bb2e41a1661c895cfac801ce648c6738ff0b16e39d9554",
@@ -749,14 +769,8 @@
     "copilot-overview": {
       "current_hash": "4225cfd2bffa761176bb2e41a1661c895cfac801ce648c6738ff0b16e39d9554",
       "previous_hash": "4225cfd2bffa761176bb2e41a1661c895cfac801ce648c6738ff0b16e39d9554",
-      "last_changed": "2026-12-01T13:45:13Z",
+      "last_changed": "2026-12-04T07:09:10Z",
       "history": [
-        {
-          "hash": "ca656105a7a966c503f55465d98746d748383ac5e9e89a20df7896413e4f97d7",
-          "timestamp": "2026-07-17T07:41:57Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "d624601dae0ade678457c69d56a6d2a30d4746b75020fac484be950790620b42",
           "timestamp": "2026-08-07T07:32:13Z",
@@ -810,20 +824,20 @@
           "timestamp": "2026-12-01T13:45:13Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "4225cfd2bffa761176bb2e41a1661c895cfac801ce648c6738ff0b16e39d9554",
+          "timestamp": "2026-12-04T07:09:10Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-getting-started": {
       "current_hash": "3ec5615a8c7e194fea84c7d5b93e3c192dd39a450fdac3cdff7d761700857cc9",
       "previous_hash": "3ec5615a8c7e194fea84c7d5b93e3c192dd39a450fdac3cdff7d761700857cc9",
-      "last_changed": "2026-12-01T13:45:15Z",
+      "last_changed": "2026-12-04T07:09:11Z",
       "history": [
-        {
-          "hash": "136236b745645f9158f195a5d24d5e6d4243438a8c8d262ac7e6da6a39fa4d1f",
-          "timestamp": "2026-07-17T07:41:59Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "4b65aa6d87f0b435a7ebdf8ad21e1761873acb61564443309a879a9894320359",
           "timestamp": "2026-08-07T07:32:14Z",
@@ -877,20 +891,20 @@
           "timestamp": "2026-12-01T13:45:15Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "3ec5615a8c7e194fea84c7d5b93e3c192dd39a450fdac3cdff7d761700857cc9",
+          "timestamp": "2026-12-04T07:09:11Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-chat": {
       "current_hash": "608709c29793e31177379d80518fcec5feaf09dcc17c5dbb89ae5c999d35b63e",
       "previous_hash": "608709c29793e31177379d80518fcec5feaf09dcc17c5dbb89ae5c999d35b63e",
-      "last_changed": "2026-12-01T13:45:16Z",
+      "last_changed": "2026-12-04T07:09:13Z",
       "history": [
-        {
-          "hash": "4499c12de4b216068893287e1884847755c94df334a35cc84836a0572e0cf4e3",
-          "timestamp": "2026-07-17T07:42:00Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "9da6916487bbfdd67e2878a780a5e42623eed135d5f1a5e8c01c9d2ac9673587",
           "timestamp": "2026-08-07T07:32:15Z",
@@ -944,20 +958,20 @@
           "timestamp": "2026-12-01T13:45:16Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "608709c29793e31177379d80518fcec5feaf09dcc17c5dbb89ae5c999d35b63e",
+          "timestamp": "2026-12-04T07:09:13Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-extensions-overview": {
       "current_hash": "e5b76567836aace1b23d408b061e87d94e17719756daf3a21ef57cd1e8a168b2",
       "previous_hash": "e5b76567836aace1b23d408b061e87d94e17719756daf3a21ef57cd1e8a168b2",
-      "last_changed": "2026-12-01T13:45:17Z",
+      "last_changed": "2026-12-04T07:09:14Z",
       "history": [
-        {
-          "hash": "75f3054c92823314f779b3c980da1ee4577930fd33dcc884b2cf4e13338fb8fe",
-          "timestamp": "2026-07-17T07:42:02Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "75f3054c92823314f779b3c980da1ee4577930fd33dcc884b2cf4e13338fb8fe",
           "timestamp": "2026-08-07T07:32:17Z",
@@ -1011,20 +1025,20 @@
           "timestamp": "2026-12-01T13:45:17Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "e5b76567836aace1b23d408b061e87d94e17719756daf3a21ef57cd1e8a168b2",
+          "timestamp": "2026-12-04T07:09:14Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-extensions-integration": {
       "current_hash": "e5b76567836aace1b23d408b061e87d94e17719756daf3a21ef57cd1e8a168b2",
       "previous_hash": "e5b76567836aace1b23d408b061e87d94e17719756daf3a21ef57cd1e8a168b2",
-      "last_changed": "2026-12-01T13:45:19Z",
+      "last_changed": "2026-12-04T07:09:15Z",
       "history": [
-        {
-          "hash": "75f3054c92823314f779b3c980da1ee4577930fd33dcc884b2cf4e13338fb8fe",
-          "timestamp": "2026-07-17T07:42:03Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "75f3054c92823314f779b3c980da1ee4577930fd33dcc884b2cf4e13338fb8fe",
           "timestamp": "2026-08-07T07:32:18Z",
@@ -1078,20 +1092,20 @@
           "timestamp": "2026-12-01T13:45:19Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "e5b76567836aace1b23d408b061e87d94e17719756daf3a21ef57cd1e8a168b2",
+          "timestamp": "2026-12-04T07:09:15Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-custom-instructions": {
       "current_hash": "74ba428c5f35bff89dad08468ac898a7ca4885323d6f516c1771f254fec915a3",
       "previous_hash": "74ba428c5f35bff89dad08468ac898a7ca4885323d6f516c1771f254fec915a3",
-      "last_changed": "2026-12-01T13:45:20Z",
+      "last_changed": "2026-12-04T07:09:17Z",
       "history": [
-        {
-          "hash": "f09472fdbd9cd02043befd6a05eda426de89e8f97b1ff1340ba0fe001154846c",
-          "timestamp": "2026-07-17T07:42:05Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "416af2934751338a34205135dae0cc72cd19d368a5cd1edf17c5834d796637f3",
           "timestamp": "2026-08-07T07:32:19Z",
@@ -1145,20 +1159,20 @@
           "timestamp": "2026-12-01T13:45:20Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "74ba428c5f35bff89dad08468ac898a7ca4885323d6f516c1771f254fec915a3",
+          "timestamp": "2026-12-04T07:09:17Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-best-practices": {
       "current_hash": "d5348296dbd24295d2f22b9ac1c441ebc178e88309af1dd10ba60994b36216ea",
       "previous_hash": "d5348296dbd24295d2f22b9ac1c441ebc178e88309af1dd10ba60994b36216ea",
-      "last_changed": "2026-12-01T13:45:21Z",
+      "last_changed": "2026-12-04T07:09:18Z",
       "history": [
-        {
-          "hash": "8c2cddd9950ec0cbf3594c5538f05b1cf3ea9e0b3b5b88d59f7e4786ae2be961",
-          "timestamp": "2026-07-17T07:42:06Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "8c2cddd9950ec0cbf3594c5538f05b1cf3ea9e0b3b5b88d59f7e4786ae2be961",
           "timestamp": "2026-08-07T07:32:21Z",
@@ -1212,20 +1226,20 @@
           "timestamp": "2026-12-01T13:45:21Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "d5348296dbd24295d2f22b9ac1c441ebc178e88309af1dd10ba60994b36216ea",
+          "timestamp": "2026-12-04T07:09:18Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-prompt-engineering": {
       "current_hash": "662b69485853cdb61012c799eba1ca74630f599a82696e19790fc82f580955c3",
       "previous_hash": "662b69485853cdb61012c799eba1ca74630f599a82696e19790fc82f580955c3",
-      "last_changed": "2026-12-01T13:45:23Z",
+      "last_changed": "2026-12-04T07:09:19Z",
       "history": [
-        {
-          "hash": "c7002649a6a6514e48448a85b9a80c846716e284909d0d07543a15e91d19c24b",
-          "timestamp": "2026-07-17T07:42:08Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "c7002649a6a6514e48448a85b9a80c846716e284909d0d07543a15e91d19c24b",
           "timestamp": "2026-08-07T07:32:22Z",
@@ -1279,20 +1293,20 @@
           "timestamp": "2026-12-01T13:45:23Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "662b69485853cdb61012c799eba1ca74630f599a82696e19790fc82f580955c3",
+          "timestamp": "2026-12-04T07:09:19Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-asking-questions": {
       "current_hash": "608709c29793e31177379d80518fcec5feaf09dcc17c5dbb89ae5c999d35b63e",
       "previous_hash": "608709c29793e31177379d80518fcec5feaf09dcc17c5dbb89ae5c999d35b63e",
-      "last_changed": "2026-12-01T13:45:24Z",
+      "last_changed": "2026-12-04T07:09:21Z",
       "history": [
-        {
-          "hash": "4499c12de4b216068893287e1884847755c94df334a35cc84836a0572e0cf4e3",
-          "timestamp": "2026-07-17T07:42:09Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "9da6916487bbfdd67e2878a780a5e42623eed135d5f1a5e8c01c9d2ac9673587",
           "timestamp": "2026-08-07T07:32:23Z",
@@ -1346,20 +1360,20 @@
           "timestamp": "2026-12-01T13:45:24Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "608709c29793e31177379d80518fcec5feaf09dcc17c5dbb89ae5c999d35b63e",
+          "timestamp": "2026-12-04T07:09:21Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-code-suggestions": {
       "current_hash": "550137a75946970e9190f58657ac0201adb05f68a791806c6cd625285b78c167",
       "previous_hash": "550137a75946970e9190f58657ac0201adb05f68a791806c6cd625285b78c167",
-      "last_changed": "2026-12-01T13:45:25Z",
+      "last_changed": "2026-12-04T07:09:22Z",
       "history": [
-        {
-          "hash": "b86fa55dbfa12c09f5e796f4aa6b9eb0d05b8f9f38859655eee74c33fbd55756",
-          "timestamp": "2026-07-17T07:42:13Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "b86fa55dbfa12c09f5e796f4aa6b9eb0d05b8f9f38859655eee74c33fbd55756",
           "timestamp": "2026-08-07T07:32:25Z",
@@ -1413,20 +1427,20 @@
           "timestamp": "2026-12-01T13:45:25Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "550137a75946970e9190f58657ac0201adb05f68a791806c6cd625285b78c167",
+          "timestamp": "2026-12-04T07:09:22Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-managing-organization": {
       "current_hash": "ff9e1bd9c4b2a3d39afcc7ee06cfe1185755ec677304c6dd8446c57cbe212478",
       "previous_hash": "ff9e1bd9c4b2a3d39afcc7ee06cfe1185755ec677304c6dd8446c57cbe212478",
-      "last_changed": "2026-12-01T13:45:27Z",
+      "last_changed": "2026-12-04T07:09:25Z",
       "history": [
-        {
-          "hash": "52184509c2b21852646f61320ecf2ad9512c7c576dd62909b30f83b9214fc4b2",
-          "timestamp": "2026-07-17T07:42:14Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "4c931b5f74529bdb4e3b0268df196ede43ff3d3ff23b0b3405df4872bb8d9abb",
           "timestamp": "2026-08-07T07:32:26Z",
@@ -1480,20 +1494,20 @@
           "timestamp": "2026-12-01T13:45:27Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "ff9e1bd9c4b2a3d39afcc7ee06cfe1185755ec677304c6dd8446c57cbe212478",
+          "timestamp": "2026-12-04T07:09:25Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-configuration": {
       "current_hash": "9b30f8edd0e858c987cb533f7c216cdc8d659d02287f8ee1ccb5a8d0ebf498ee",
       "previous_hash": "9b30f8edd0e858c987cb533f7c216cdc8d659d02287f8ee1ccb5a8d0ebf498ee",
-      "last_changed": "2026-12-01T13:45:28Z",
+      "last_changed": "2026-12-04T07:09:26Z",
       "history": [
-        {
-          "hash": "e5ade44511575c787565c41f6a55bb4dc3d9ddd598d509fd87450a19aa980b79",
-          "timestamp": "2026-07-17T07:42:15Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "e5ade44511575c787565c41f6a55bb4dc3d9ddd598d509fd87450a19aa980b79",
           "timestamp": "2026-08-07T07:32:27Z",
@@ -1547,20 +1561,20 @@
           "timestamp": "2026-12-01T13:45:28Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "9b30f8edd0e858c987cb533f7c216cdc8d659d02287f8ee1ccb5a8d0ebf498ee",
+          "timestamp": "2026-12-04T07:09:26Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-responsible-use": {
       "current_hash": "5405031ff7fb3ad7ba2abcb25d8b47e60e82b104bd391e54d46ea667fb14e4b6",
       "previous_hash": "5405031ff7fb3ad7ba2abcb25d8b47e60e82b104bd391e54d46ea667fb14e4b6",
-      "last_changed": "2026-12-01T13:45:29Z",
+      "last_changed": "2026-12-04T07:09:27Z",
       "history": [
-        {
-          "hash": "582580d3be2d23ae0c19b95b7694c3e6514ef59db17884caaa3c585358aa1760",
-          "timestamp": "2026-07-17T07:42:16Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "582580d3be2d23ae0c19b95b7694c3e6514ef59db17884caaa3c585358aa1760",
           "timestamp": "2026-08-07T07:32:29Z",
@@ -1614,20 +1628,20 @@
           "timestamp": "2026-12-01T13:45:29Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "5405031ff7fb3ad7ba2abcb25d8b47e60e82b104bd391e54d46ea667fb14e4b6",
+          "timestamp": "2026-12-04T07:09:27Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     },
     "copilot-troubleshooting": {
       "current_hash": "83a540925713c7ecd787829d98b87bffb8e8b9ae76ec448ec184649597f69743",
       "previous_hash": "83a540925713c7ecd787829d98b87bffb8e8b9ae76ec448ec184649597f69743",
-      "last_changed": "2026-12-01T13:45:31Z",
+      "last_changed": "2026-12-04T07:09:29Z",
       "history": [
-        {
-          "hash": "e6e1cc1604bde0acbd6bb6098b982238066ff9817500b89d12f23e9e3dd8b42a",
-          "timestamp": "2026-07-17T07:42:18Z",
-          "changed": true,
-          "has_diff": false
-        },
         {
           "hash": "e6e1cc1604bde0acbd6bb6098b982238066ff9817500b89d12f23e9e3dd8b42a",
           "timestamp": "2026-08-07T07:32:30Z",
@@ -1681,6 +1695,12 @@
           "timestamp": "2026-12-01T13:45:31Z",
           "changed": false,
           "has_diff": false
+        },
+        {
+          "hash": "83a540925713c7ecd787829d98b87bffb8e8b9ae76ec448ec184649597f69743",
+          "timestamp": "2026-12-04T07:09:29Z",
+          "changed": false,
+          "has_diff": false
         }
       ]
     }
@@ -1689,7 +1709,7 @@
     "total_docs": 14,
     "total_blog_posts": 104,
     "total_videos": 203,
-    "last_successful_scrape": "2026-12-01T13:45:32Z",
+    "last_successful_scrape": "2026-12-04T07:09:30Z",
     "total_github_next_projects": 29
   },
   "github_next_urls": [

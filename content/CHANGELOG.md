@@ -2,11 +2,25 @@
 
 > Complete historical timeline of features, updates, and improvements
 
-**Last Updated**: December 01, 2026
+**Last Updated**: December 04, 2026
 
 This file contains the complete history of GitHub Copilot updates tracked by this repository. For recent updates (last 30 days), see [WHATS-NEW.md](WHATS-NEW.md).
 
 ---
+
+## December 2026
+
+- **Dec 3, 2026** - [Focused issue timeline in public preview](https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/) (Blog)
+- **Dec 3, 2026** - [Pull request Overview updates for comments and reviews](https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/) (Blog)
+- **Dec 3, 2026** - [SHA-256 Git repositories are now in public preview](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/) (Blog)
+- **Dec 3, 2026** - [Connect Azure DevOps, Trello, Cypress, and more to Copilot](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/) (Blog)
+- **Dec 3, 2026** - [Copilot code review: Dependency vulnerability and license compliance scans](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/) (Blog)
+- **Dec 3, 2026** - [GitHub Copilot server-to-server authentication is now generally available](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/) (Blog)
+- **Dec 2, 2026** - [Billing usage report API limited to the past 24 months](https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/) (Blog)
+- **Dec 2, 2026** - [pull_request_target enforcement begins December 2](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/) (Blog)
+- **Dec 2, 2026** - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) (Blog)
+- **Dec 2, 2026** - [Usage reports now include a user ID column](https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/) (Blog)
+- **Dec 2, 2026** - [Per-model token breakdown in the AI usage REST API](https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/) (Blog)
 
 ## November 2026
 
@@ -17,12 +31,15 @@ This file contains the complete history of GitHub Copilot updates tracked by thi
 - **Nov 30, 2026** - [GitHub Code Quality enablement and disablement fixes](https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes) (Blog)
 - **Nov 30, 2026** - [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026) (Blog)
 - **Nov 30, 2026** - ["AI code has a smell to it": Char Stiles on LLMs and creative coding](https://www.youtube.com/shorts/gOMIygEIXOw) (Video)
+- **Nov 30, 2026** - [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/) (Blog)
 - **Nov 28, 2026** - [Security in 60 Seconds: AI and Your Dependencies](https://www.youtube.com/shorts/3shsewMwDV0) (Video)
 - **Nov 26, 2026** - [Is AI creating a cybersecurity crisis or giving defenders the edge?](https://www.youtube.com/watch?v=wfc5iETZFnQ) (Video)
 - **Nov 25, 2026** - [Copilot code review billing will default to the organization](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization) (Blog)
 - **Nov 25, 2026** - [How to choose the next safe step in application modernization](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/) (Blog)
 - **Nov 25, 2026** - [From algoraves to quantum computing: creative coding with Char Stiles | S02E08 | The GitHub Podcast](https://www.youtube.com/watch?v=L9YOFAglB04) (Video)
+- **Nov 25, 2026** - [Art of play in the age of AI](https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/) (Blog)
 - **Nov 24, 2026** - [More predictable notifications on GitHub.com](https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com) (Blog)
+- **Nov 24, 2026** - [These are the gifts developers will actually want](https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/) (Blog)
 - **Nov 23, 2026** - [Issue statuses and repository boards are in public preview](https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview) (Blog)
 - **Nov 23, 2026** - [Usage reports will include a user ID column starting December 1](https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1) (Blog)
 - **Nov 23, 2026** - [Code coverage uploads now flag invalid report formats](https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats) (Blog)
@@ -34,6 +51,7 @@ This file contains the complete history of GitHub Copilot updates tracked by thi
 - **Nov 20, 2026** - [GitHub Enterprise Server 3.23 release candidate](https://github.blog/changelog/2026-11-20-github-enterprise-server-3-23-release-candidate) (Blog)
 - **Nov 20, 2026** - [Security advisory permissions are now generally available](https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available) (Blog)
 - **Nov 20, 2026** - [Building domain-specific AI agents for hardware reliability at NVIDIA](https://www.youtube.com/watch?v=M_tzUBAfRP0) (Video)
+- **Nov 19, 2026** - [The best things in open source are built together](https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/) (Blog)
 - **Nov 18, 2026** - [Connect Supabase, Box, Calendly, and more to Copilot](https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot) (Blog)
 - **Nov 18, 2026** - [Gemini 4 Neon in GitHub Copilot](https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot) (Blog)
 - **Nov 18, 2026** - [Customize GitHub Copilot for your team](https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team) (Blog)
@@ -44,6 +62,8 @@ This file contains the complete history of GitHub Copilot updates tracked by thi
 - **Nov 17, 2026** - [GitHub Copilot in JetBrains, Ignite releases](https://github.blog/changelog/2026-11-17-github-copilot-in-jetbrains-ignite-releases) (Blog)
 - **Nov 17, 2026** - [OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available) (Blog)
 - **Nov 17, 2026** - [GitHub Copilot app, Microsoft Ignite releases](https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases) (Blog)
+- **Nov 17, 2026** - [Maintainers don’t need more AI bug reports. They need fixes.](https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/) (Blog)
+- **Nov 13, 2026** - [GitHub availability report: October 2026](https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/) (Blog)
 - **Nov 12, 2026** - [Actions for ARM32 Linux & Windows retirement](https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement) (Blog)
 - **Nov 12, 2026** - [Build once, run on any agent: A practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/) (Blog)
 - **Nov 12, 2026** - [Public monitoring alerts now have direct links](https://github.blog/changelog/2026-11-12-public-monitoring-alerts-now-have-direct-links) (Blog)
