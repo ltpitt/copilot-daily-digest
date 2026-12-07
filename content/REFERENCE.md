@@ -85,7 +85,7 @@ Quick access to official documentation organized by topic.
 - [GitHub Copilot Trust Center](https://resources.github.com/copilot-trust-center/)
 - [GitHub Copilot FAQ](https://github.com/features/copilot#faq)
 - [GitHub Skills - Copilot](https://skills.github.com/)
-- [GitHub Blog - Copilot Tag](https://github.blog/tag/copilot/)
+- [GitHub Blog - Copilot Tag](https://github.blog/tag/github-copilot/)
 - [GitHub Community Discussions](https://github.com/orgs/community/discussions/categories/copilot)
 
 ---
