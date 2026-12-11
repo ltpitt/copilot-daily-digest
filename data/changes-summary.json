@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T07:10:01.750914+00:00",
+  "generated_at": "2026-12-11T07:10:59.845357+00:00",
   "has_changes": true,
-  "total_changes": 20,
+  "total_changes": 19,
   "docs": {
     "changed": [],
     "new": [],
@@ -24,223 +24,255 @@
     "deleted": []
   },
   "blog": {
-    "new_count": 20,
+    "new_count": 16,
     "new_posts": [
       {
-        "title": "GitHub Copilot server-to-server authentication is now generally available",
-        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-        "date": "2026-12-04T01:29:34Z",
-        "summary": "<p>Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short"
+        "title": "Update on the May 2026 GitHub security incident",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "date": "2026-12-10T22:01:44Z",
+        "summary": "<p>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-m"
       },
       {
-        "title": "Pull request Overview updates for comments and reviews",
-        "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-        "date": "2026-12-04T00:30:02Z",
-        "summary": "<p>You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-"
+        "title": "Issue statuses and repository boards preview improvements",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+        "date": "2026-12-10T19:43:04Z",
+        "summary": "<p>Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-1"
       },
       {
-        "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-        "date": "2026-12-03T23:47:58Z",
-        "summary": "<p>Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.</p>\n<p>The post <a "
+        "title": "Programmatic tool calling in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "date": "2026-12-10T19:34:24Z",
+        "summary": "<p>You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.</p>\n<p>The post <a href=\"https:/"
       },
       {
-        "title": "Focused issue timeline in public preview",
-        "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-        "date": "2026-12-03T20:26:56Z",
-        "summary": "<p>Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-03-f"
+        "title": "Issue artifacts are now generally available",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+        "date": "2026-12-10T18:37:50Z",
+        "summary": "<p>Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizat"
       },
       {
-        "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-        "date": "2026-12-03T20:05:47Z",
-        "summary": "<p>You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you"
+        "title": "View and remove organization access to your npm packages",
+        "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+        "date": "2026-12-10T17:57:14Z",
+        "summary": "<p>You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access gran"
       },
       {
-        "title": "SHA-256 Git repositories are now in public preview",
-        "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-        "date": "2026-12-03T17:11:20Z",
-        "summary": "<p>Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new"
+        "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+        "date": "2026-12-10T17:56:49Z",
+        "summary": "<p>GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.</p>\n<p>The post <"
       },
       {
-        "title": "How do you build securely when AI is writing more of the code?",
-        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-        "date": "2026-12-02T18:30:34Z",
-        "summary": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.git"
+        "title": "Image generation in GitHub Copilot is generally available",
+        "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+        "date": "2026-12-10T17:42:01Z",
+        "summary": "<p>You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-"
       },
       {
-        "title": "Per-model token breakdown in the AI usage REST API",
-        "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-        "date": "2026-12-02T18:22:05Z",
-        "summary": "<p>You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:</p>\n<p>The post <a href=\"https://bl"
+        "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+        "date": "2026-12-10T06:51:01Z",
+        "summary": "<p>Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze"
       },
       {
-        "title": "Billing usage report API limited to the past 24 months",
-        "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-        "date": "2026-12-02T16:31:54Z",
-        "summary": "<p>Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as t"
+        "title": "GitHub availability report: November 2026",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "date": "2026-12-10T01:36:41Z",
+        "summary": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availabil"
       },
       {
-        "title": "Usage reports now include a user ID column",
-        "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
-        "date": "2026-12-02T16:07:21Z",
-        "summary": "<p>Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for "
+        "title": "Severity filters for GitHub Copilot code review",
+        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+        "date": "2026-12-09T22:36:10Z",
+        "summary": "<p>You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-1"
       },
       {
-        "title": "pull_request_target enforcement begins December 2",
-        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
-        "date": "2026-12-02T13:44:10Z",
-        "summary": "<p>Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly "
+        "title": "Creative coding from algoraves to quantum computing",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+        "date": "2026-12-09T18:29:37Z",
+        "summary": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/gener"
       },
       {
-        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-        "date": "2026-11-30T17:30:00Z",
-        "summary": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-"
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+        "date": "2026-12-09T17:01:50Z",
+        "summary": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplish"
       },
       {
-        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-        "date": "2026-11-30T16:00:00Z",
-        "summary": "<p>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metada"
+        "title": "Dependabot self-hosted runners will require Docker 23+",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+        "date": "2026-12-08T22:21:55Z",
+        "summary": "<p>Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an"
       },
       {
-        "title": "Art of play in the age of AI",
-        "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-        "date": "2026-11-25T16:00:00Z",
-        "summary": "<p>Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.</p>\n<p>The post <a href=\"https://b"
+        "title": "Dependabot alerts now pause on inactive repositories",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+        "date": "2026-12-08T21:56:45Z",
+        "summary": "<p>GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabil"
       },
       {
-        "title": "How to choose the next safe step in application modernization",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-        "date": "2026-11-25T15:00:00Z",
-        "summary": "<p>Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/git"
+        "title": "Secure your repository in two minutes with gh secure",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "date": "2026-12-08T20:06:26Z",
+        "summary": "<p>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</p>\n<p>The post <a href=\"https://blog.github.com/security/secure-your-rep"
       },
       {
-        "title": "These are the gifts developers will actually want",
-        "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-        "date": "2026-11-24T16:00:00Z",
-        "summary": "<p>The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.</p>\n<p>The post <a href=\"https://blog.gith"
-      },
-      {
-        "title": "The best things in open source are built together",
-        "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-        "date": "2026-11-19T16:00:00Z",
-        "summary": "<p>Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.</p>\n<p>The post <a href=\"https://blog.github.com/open-source/maintainers/t"
-      },
-      {
-        "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-        "date": "2026-11-17T18:29:29Z",
-        "summary": "<p>In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers hav"
-      },
-      {
-        "title": "Building the Agent Host Protocol for sessions that continue across devices",
-        "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-        "date": "2026-11-17T18:20:40Z",
-        "summary": "<p>Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.</p>\n<p>The post <a href=\"https://blog.github.com/engineering/e"
-      },
-      {
-        "title": "GitHub availability report: October 2026",
-        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
-        "date": "2026-11-13T00:20:16Z",
-        "summary": "<p>In October, we experienced eight incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availabil"
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "date": "2026-12-07T16:54:29Z",
+        "summary": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent I"
       }
     ]
   },
   "videos": {
-    "new_count": 0,
-    "new_videos": []
+    "new_count": 3,
+    "new_videos": [
+      {
+        "title": "Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais",
+        "video_id": "MhUmAKLfpRg",
+        "date": "2026-12-10T15:00:35+00:00",
+        "thumbnail": "https://i2.ytimg.com/vi/MhUmAKLfpRg/hqdefault.jpg"
+      },
+      {
+        "title": "Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast",
+        "video_id": "9f_yhjTTfQg",
+        "date": "2026-12-09T15:00:33+00:00",
+        "thumbnail": "https://i2.ytimg.com/vi/9f_yhjTTfQg/hqdefault.jpg"
+      },
+      {
+        "title": "Open Source Friday Special: How GitHub secures open source",
+        "video_id": "2Y1eC1Tzp8I",
+        "date": "2026-12-05T06:40:50+00:00",
+        "thumbnail": "https://i3.ytimg.com/vi/2Y1eC1Tzp8I/hqdefault.jpg"
+      }
+    ]
   },
   "trainings": {
     "new_count": 0,
     "new_trainings": []
   },
-  "summary_text": "Changes detected on December 04, 2026:\n\n📝 Blog Posts: 20 new articles\n  - \"GitHub Copilot server-to-server authentication is now generally available\" (2026-12-04)\n  - \"Pull request Overview updates for comments and reviews\" (2026-12-04)\n  - \"Copilot code review: Dependency vulnerability and license compliance scans\" (2026-12-03)\n  - \"Focused issue timeline in public preview\" (2026-12-03)\n  - \"Connect Azure DevOps, Trello, Cypress, and more to Copilot\" (2026-12-03)\n\nTotal: 20 changes detected",
+  "summary_text": "Changes detected on December 11, 2026:\n\n📝 Blog Posts: 16 new articles\n  - \"Update on the May 2026 GitHub security incident\" (2026-12-10)\n  - \"Issue statuses and repository boards preview improvements\" (2026-12-10)\n  - \"Programmatic tool calling in GitHub Copilot\" (2026-12-10)\n  - \"Issue artifacts are now generally available\" (2026-12-10)\n  - \"View and remove organization access to your npm packages\" (2026-12-10)\n\n🎥 Videos: 3 new videos\n  - \"Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais\" (2026-12-10)\n  - \"Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast\" (2026-12-09)\n  - \"Open Source Friday Special: How GitHub secures open source\" (2026-12-05)\n\nTotal: 19 changes detected",
   "whats_new_7_days": {
     "period": "Last 7 days",
-    "total_changes": 13,
+    "total_changes": 19,
     "new_docs": [],
     "new_blog_posts": [
       {
-        "title": "GitHub Copilot server-to-server authentication is now generally available",
-        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-        "date": "2026-12-04T01:29:34Z",
-        "summary": "<p>Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short"
+        "title": "Update on the May 2026 GitHub security incident",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "date": "2026-12-10T22:01:44Z",
+        "summary": "<p>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-m"
       },
       {
-        "title": "Pull request Overview updates for comments and reviews",
-        "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-        "date": "2026-12-04T00:30:02Z",
-        "summary": "<p>You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-"
+        "title": "Issue statuses and repository boards preview improvements",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+        "date": "2026-12-10T19:43:04Z",
+        "summary": "<p>Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-1"
       },
       {
-        "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-        "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-        "date": "2026-12-03T23:47:58Z",
-        "summary": "<p>Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.</p>\n<p>The post <a "
+        "title": "Programmatic tool calling in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+        "date": "2026-12-10T19:34:24Z",
+        "summary": "<p>You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.</p>\n<p>The post <a href=\"https:/"
       },
       {
-        "title": "Focused issue timeline in public preview",
-        "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-        "date": "2026-12-03T20:26:56Z",
-        "summary": "<p>Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-03-f"
+        "title": "Issue artifacts are now generally available",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+        "date": "2026-12-10T18:37:50Z",
+        "summary": "<p>Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizat"
       },
       {
-        "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-        "date": "2026-12-03T20:05:47Z",
-        "summary": "<p>You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you"
+        "title": "View and remove organization access to your npm packages",
+        "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+        "date": "2026-12-10T17:57:14Z",
+        "summary": "<p>You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access gran"
       },
       {
-        "title": "SHA-256 Git repositories are now in public preview",
-        "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-        "date": "2026-12-03T17:11:20Z",
-        "summary": "<p>Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new"
+        "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+        "date": "2026-12-10T17:56:49Z",
+        "summary": "<p>GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.</p>\n<p>The post <"
       },
       {
-        "title": "How do you build securely when AI is writing more of the code?",
-        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-        "date": "2026-12-02T18:30:34Z",
-        "summary": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.git"
+        "title": "Image generation in GitHub Copilot is generally available",
+        "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+        "date": "2026-12-10T17:42:01Z",
+        "summary": "<p>You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-"
       },
       {
-        "title": "Per-model token breakdown in the AI usage REST API",
-        "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-        "date": "2026-12-02T18:22:05Z",
-        "summary": "<p>You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:</p>\n<p>The post <a href=\"https://bl"
+        "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+        "date": "2026-12-10T06:51:01Z",
+        "summary": "<p>Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze"
       },
       {
-        "title": "Billing usage report API limited to the past 24 months",
-        "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-        "date": "2026-12-02T16:31:54Z",
-        "summary": "<p>Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as t"
+        "title": "GitHub availability report: November 2026",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "date": "2026-12-10T01:36:41Z",
+        "summary": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availabil"
       },
       {
-        "title": "Usage reports now include a user ID column",
-        "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
-        "date": "2026-12-02T16:07:21Z",
-        "summary": "<p>Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for "
+        "title": "Severity filters for GitHub Copilot code review",
+        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+        "date": "2026-12-09T22:36:10Z",
+        "summary": "<p>You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-1"
       },
       {
-        "title": "pull_request_target enforcement begins December 2",
-        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
-        "date": "2026-12-02T13:44:10Z",
-        "summary": "<p>Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly "
+        "title": "Creative coding from algoraves to quantum computing",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+        "date": "2026-12-09T18:29:37Z",
+        "summary": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/gener"
       },
       {
-        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-        "date": "2026-11-30T17:30:00Z",
-        "summary": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-"
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+        "date": "2026-12-09T17:01:50Z",
+        "summary": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplish"
       },
       {
-        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-        "date": "2026-11-30T16:00:00Z",
-        "summary": "<p>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metada"
+        "title": "Dependabot self-hosted runners will require Docker 23+",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+        "date": "2026-12-08T22:21:55Z",
+        "summary": "<p>Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an"
+      },
+      {
+        "title": "Dependabot alerts now pause on inactive repositories",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+        "date": "2026-12-08T21:56:45Z",
+        "summary": "<p>GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabil"
+      },
+      {
+        "title": "Secure your repository in two minutes with gh secure",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "date": "2026-12-08T20:06:26Z",
+        "summary": "<p>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</p>\n<p>The post <a href=\"https://blog.github.com/security/secure-your-rep"
+      },
+      {
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "date": "2026-12-07T16:54:29Z",
+        "summary": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent I"
       }
     ],
-    "new_videos": []
+    "new_videos": [
+      {
+        "title": "Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais",
+        "video_id": "MhUmAKLfpRg",
+        "date": "2026-12-10T15:00:35+00:00",
+        "thumbnail": "https://i2.ytimg.com/vi/MhUmAKLfpRg/hqdefault.jpg"
+      },
+      {
+        "title": "Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast",
+        "video_id": "9f_yhjTTfQg",
+        "date": "2026-12-09T15:00:33+00:00",
+        "thumbnail": "https://i2.ytimg.com/vi/9f_yhjTTfQg/hqdefault.jpg"
+      },
+      {
+        "title": "Open Source Friday Special: How GitHub secures open source",
+        "video_id": "2Y1eC1Tzp8I",
+        "date": "2026-12-05T06:40:50+00:00",
+        "thumbnail": "https://i3.ytimg.com/vi/2Y1eC1Tzp8I/hqdefault.jpg"
+      }
+    ]
   }
 }
