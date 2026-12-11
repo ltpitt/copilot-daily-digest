@@ -22,7 +22,7 @@ Welcome to your daily, modular, and up-to-date resource for all things GitHub Co
 
 ## Official Resources
 - [GitHub Copilot Docs](https://docs.github.com/copilot)
-- [GitHub Copilot Blog](https://github.blog/tag/copilot/)
+- [GitHub Copilot Blog](https://github.blog/tag/github-copilot/)
 - [GitHub Next](https://githubnext.com/)
 - [GitHub Skills](https://skills.github.com/)
 - [Microsoft Learn](https://learn.microsoft.com/training/)

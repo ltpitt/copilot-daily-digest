@@ -33,8 +33,7 @@ You can now view and remove organization access from a new Organizations section
 ### [Issue artifacts are now generally available](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/)
 *Dec 10, 2026*
 
-Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizations alongside the work, they give coding agents richer context and teams a durable record as the work evolves. With general availability, you can now:
-View artifacts in full-screen mode.
+Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. Teams can view artifacts full-screen and create, edit, and view HTML artifacts in the GitHub Copilot app.
 
 ### [Issue statuses and repository boards preview improvements](https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/)
 *Dec 10, 2026*
@@ -68,7 +67,7 @@ You can describe the image you need in chat and get a file you can use in your p
 ### [Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais](https://www.youtube.com/shorts/MhUmAKLfpRg)
 *Dec 10, 2026*
 
-What does it actually cost to run AI coding agents at trillion-token scale? In this clip from The GitHub Podcast, Command Code founder and CEO Ahmad Awais breaks down the token economics behind...
+What does it cost to run AI coding agents at trillion-token scale? Command Code founder Ahmad Awais compares the cost of processing trillions of tokens with frontier and open-weight models.
 
 ### [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/)
 *Dec 9, 2026*
@@ -93,7 +92,7 @@ You can now choose which comment severities GitHub Copilot code review posts on 
 ### [Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast](https://www.youtube.com/watch?v=9f_yhjTTfQg)
 *Dec 9, 2026*
 
-Live from GitHub Universe 2026, Andrea Griffiths sits down with Ahmad Awais, founder and CEO of Command Code. Ahmad walks through the accidental path that led him to build a model repair layer for...
+At GitHub Universe 2026, Andrea Griffiths speaks with Command Code founder Ahmad Awais about building a model repair layer for open-weight models. Awais discusses real-time nudges, token economics, and navigating software careers as AI changes development.
 
 ### [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/)
 *Dec 8, 2026*
