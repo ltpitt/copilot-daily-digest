@@ -2,7 +2,7 @@
 
 > Complete historical timeline of features, updates, and improvements
 
-**Last Updated**: December 04, 2026
+**Last Updated**: December 18, 2026
 
 This file contains the complete history of GitHub Copilot updates tracked by this repository. For recent updates (last 30 days), see [WHATS-NEW.md](WHATS-NEW.md).
 
@@ -10,6 +10,25 @@ This file contains the complete history of GitHub Copilot updates tracked by thi
 
 ## December 2026
 
+- **Dec 17, 2026** - [GitHub Copilot app versions now available in the usage metrics API](https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/) (Blog)
+- **Dec 17, 2026** - [List GitHub Code Quality findings with the GitHub MCP server](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/) (Blog)
+- **Dec 17, 2026** - [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/) (Blog)
+- **Dec 17, 2026** - [GitHub Code Quality checks billing before you enable it](https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/) (Blog)
+- **Dec 17, 2026** - [Secret risk assessments now show enterprise public leaks](https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/) (Blog)
+- **Dec 17, 2026** - [Rerun checks and manage reviews from pull request Overview](https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/) (Blog)
+- **Dec 17, 2026** - [Corrected VS Code agent counts in Copilot usage metrics](https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/) (Blog)
+- **Dec 17, 2026** - [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) (Blog)
+- **Dec 16, 2026** - [GitHub Copilot is now generally available in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/) (Blog)
+- **Dec 16, 2026** - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) (Blog)
+- **Dec 16, 2026** - [Enterprise teams now support up to 15,000 members](https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/) (Blog)
+- **Dec 16, 2026** - [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/) (Blog)
+- **Dec 15, 2026** - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) (Blog)
+- **Dec 10, 2026** - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) (Blog)
+- **Dec 10, 2026** - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) (Blog)
+- **Dec 9, 2026** - [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) (Blog)
+- **Dec 9, 2026** - [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/) (Blog)
+- **Dec 8, 2026** - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) (Blog)
+- **Dec 7, 2026** - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) (Blog)
 - **Dec 3, 2026** - [Focused issue timeline in public preview](https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/) (Blog)
 - **Dec 3, 2026** - [Pull request Overview updates for comments and reviews](https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/) (Blog)
 - **Dec 3, 2026** - [SHA-256 Git repositories are now in public preview](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/) (Blog)

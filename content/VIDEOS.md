@@ -1,6 +1,6 @@
 # GitHub Copilot Video Library
 
-> **Last Updated**: December 01, 2026
+> **Last Updated**: December 18, 2026
 
 > **📊 Library Stats**
 > - 📚 **203** total videos
@@ -68,15 +68,15 @@ In this episode of The GitHub Podcast Season 2, Cassidy Williams and GPS are joi
 
 **Published**: Nov 23, 2026 | **Channel**: GitHub
 
-Join us live for hours of GitHub Copilot, from the people building it and the developers putting it to work. 
+Join us live for hours of GitHub Copilot, from the people building it and the developers putting it to work.
 
-December 15, 8:00 AM Pacific. 
+December 15, 8:00 AM Pacific.
 
 #GitHubCopilot #CopilotDay #GitHub
 
-Stay up-to-date on all things GitHub by subscribing and following us at: 
+Stay up-to-date on all things GitHub by subscribing and following us at:
 
-YouTube: http://bit.ly/subgithub 
+YouTube: http://bit.ly/subgithub
 Blog: https:...
 
 [Watch on YouTube →](https://www.youtube.com/watch?v=BGAVxG5_ybs)
@@ -124,7 +124,6 @@ GitHub Copilot catches surface-level issues, but what about hardware-specific co
 ---
 
 ## Browse by Category
-
 
 ## Getting Started
 
@@ -183,9 +182,9 @@ GitHub Copilot catches surface-level issues, but what about hardware-specific co
 
 **Published**: Nov 23, 2026
 
-Join us live for hours of GitHub Copilot, from the people building it and the developers putting it to work. 
+Join us live for hours of GitHub Copilot, from the people building it and the developers putting it to work.
 
-December 15, 8:00 AM Pacific. 
+December 15, 8:00 AM Pacific.
 
 #GitHubCopilot #CopilotDay #GitHub
 
@@ -202,13 +201,13 @@ Stay up-to-date on al...
 
 **When to watch**: You're ready to dive deep into specific features or workflows.
 
-### [Security in 60 Seconds: AI and Your Dependencies](https://www.youtube.com/shorts/3shsewMwDV0)
+### [Security in 60 Seconds: AI and Your Dependencies](https://www.youtube.com/watch?v=3shsewMwDV0)
 
 **Published**: Nov 28, 2026
 
 AI helps you build fast, but it doesn't just write code. It also picks packages, and every package joins your supply chain. In this Security in 60 Seconds short, Carlin Cherry explains how to treat AI...
 
-[Watch on YouTube →](https://www.youtube.com/shorts/3shsewMwDV0)
+[Watch on YouTube →](https://www.youtube.com/watch?v=3shsewMwDV0)
 
 ---
 
@@ -233,7 +232,7 @@ What happens when you build an operating system the way you build an application
 
 **Published**: Nov 30, 2026
 
-Why does computational artist Char Stiles keep AI away from the code behind her live music and visuals? In this clip from The GitHub Podcast, Char explains why large language models act as "averager m...
+Why does computational artist Char Stiles keep AI away from the code behind her live music and visuals? In this clip from The GitHub Podcast, Char explains why large language models act as "averager machines" that predict the most typical next step, creating homogenization that strips away artistic m...
 
 [Watch on YouTube →](https://www.youtube.com/shorts/gOMIygEIXOw)
 
@@ -243,7 +242,7 @@ Why does computational artist Char Stiles keep AI away from the code behind her 
 
 **Published**: Nov 21, 2026
 
-This week's Open Source Friday is a special edition: a replay of The GitHub Podcast. Andrea Griffiths and GPS talk with Matt Lavergne (Serena) and Sam Boysel (Linux Foundation), co-authors of the Stat...
+This week's Open Source Friday is a special edition: a replay of The GitHub Podcast. Andrea Griffiths and GPS talk with Matt Lavergne (Serena) and Sam Boysel (Linux Foundation), co-authors of the State of Commercial Open Source 2026 report. They cover what the data says about funding open source sta...
 
 [Watch on YouTube →](https://www.youtube.com/watch?v=3PoFLC3mAyM)
 
