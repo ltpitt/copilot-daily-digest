@@ -12,8 +12,8 @@ This page highlights significant Copilot updates from the past 30 days. Content 
 
 *Deprecations and breaking changes from the last 30 days. See [Deprecations & Breaking Changes](DEPRECATIONS.md) for the full list.*
 
-- **Nov 30, 2026** - 🚫 **Deprecation** - [Claude Opus 4 8 Fast Deprecated On November 30 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
-- **Nov 30, 2026** - 🚫 **Deprecation** - [Deprecating Redirect Uri Fragments For Oauth And Github Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
 
 ---
 
@@ -27,8 +27,7 @@ You can now see the latest Copilot app version recorded for each user in per-use
 ### [List GitHub Code Quality findings with the GitHub MCP server](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/)
 *Dec 17, 2026*
 
-The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. With the new tool, agents can:
-List a repository's open or dismissed code quality findings. Sort findings from newest or oldest and page through the results.
+The GitHub MCP server now includes a `list_code_quality_findings` tool so AI agents can find and triage GitHub Code Quality findings without first looking up finding numbers. Agents can list open or dismissed findings for a repository, sort them by age, and page through the results.
 
 ### [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)
 *Dec 17, 2026*
@@ -62,8 +61,7 @@ We fixed a bug in Copilot usage metrics that counted Copilot agent activity in V
 ### [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/)
 *Dec 17, 2026*
 
-GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered:
-GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose.
+GitHub Copilot Day answers common questions about Copilot Fusion, including how it selects a model or model combination for each task at the chosen effort level. The recap also covers fine-tuning code reviews, building automations, and keeping AI costs predictable.
 
 ### [GitHub Copilot is now generally available in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/)
 *Dec 16, 2026*
@@ -73,7 +71,7 @@ With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding 
 ### [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/)
 *Dec 16, 2026*
 
-You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? It runs your task and compares the results to what you expect.
+GitHub Copilot skills can automate recurring tasks, but teams need a reliable way to verify their behavior across inputs and models. This step-by-step guide shows how to run evaluation cases, compare actual results with expectations, and improve a skill based on the findings.
 
 ### [Enterprise teams now support up to 15,000 members](https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/)
 *Dec 16, 2026*

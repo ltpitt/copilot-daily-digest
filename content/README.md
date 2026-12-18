@@ -15,14 +15,14 @@ Welcome to your daily, modular, and up-to-date resource for all things GitHub Co
 
 ## Current Stats
 - **Total Updates:** 460 (see [What's New](WHATS-NEW.md))
-- **Videos:** 0 (see [Videos](VIDEOS.md))
+- **Videos:** 9 (see [Videos](VIDEOS.md))
 - **Trainings:** 7 (see [Trainings](TRAININGS.md))
 - **Experimental Projects:** 29 (see [Experimental](EXPERIMENTAL.md))
 - **Deprecations & Breaking Changes:** tracked in [Deprecations](DEPRECATIONS.md)
 
 ## Official Resources
 - [GitHub Copilot Docs](https://docs.github.com/copilot)
-- [GitHub Copilot Blog](https://github.blog/tag/copilot/)
+- [GitHub Copilot Blog](https://github.blog/tag/github-copilot/)
 - [GitHub Next](https://githubnext.com/)
 - [GitHub Skills](https://skills.github.com/)
 - [Microsoft Learn](https://learn.microsoft.com/training/)
