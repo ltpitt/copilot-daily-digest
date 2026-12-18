@@ -2,7 +2,7 @@
 
 > Latest updates from the last 30 days
 
-**Last Updated**: December 04, 2026
+**Last Updated**: December 18, 2026
 
 This page highlights significant Copilot updates from the past 30 days. Content older than 30 days moves to [CHANGELOG.md](CHANGELOG.md).
 
@@ -12,92 +12,93 @@ This page highlights significant Copilot updates from the past 30 days. Content 
 
 *Deprecations and breaking changes from the last 30 days. See [Deprecations & Breaking Changes](DEPRECATIONS.md) for the full list.*
 
-- **Nov 30, 2026** - 🚫 **Deprecation** - [Deprecating redirect URI fragments for OAuth and GitHub Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
-- **Nov 30, 2026** - 🚫 **Deprecation** - [Claude Opus 4.8 (fast) deprecated on November 30, 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
-- **Nov 12, 2026** - 🗑️ **Retirement/Removal** - [Actions for ARM32 Linux & Windows retirement](https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement)
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Claude Opus 4 8 Fast Deprecated On November 30 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
+- **Nov 30, 2026** - 🚫 **Deprecation** - [Deprecating Redirect Uri Fragments For Oauth And Github Apps](https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps)
 
 ---
 
 ## This Week (Last 7 Days)
 
-### [Focused issue timeline in public preview](https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/)
-*Dec 3, 2026*
+### [GitHub Copilot app versions now available in the usage metrics API](https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/)
+*Dec 17, 2026*
 
-Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. We’re introducing a focused issue timeline as an opt-in public preview. It shows more comments and key updates up front, makes mentions from other issues and pull requests easier to find, and keeps the full issue history available in the Activity panel.
+You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. Use it to track app rollouts, find users on older versions, and check versions when troubleshooting. Scope: Enterprise and organization per-user 1-day reports, as well as the daily records in 28-day per-user reports.
 
-### [Pull request Overview updates for comments and reviews](https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/)
-*Dec 3, 2026*
+### [List GitHub Code Quality findings with the GitHub MCP server](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/)
+*Dec 17, 2026*
 
-You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. Update an out-of-date branch from the pull request header. Click the Queued badge at the top left, then select Remove from queue.
+The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. With the new tool, agents can:
+List a repository's open or dismissed code quality findings. Sort findings from newest or oldest and page through the results.
 
-### [SHA-256 Git repositories are now in public preview](https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/)
-*Dec 3, 2026*
+### [Customize GitHub Copilot in the cloud with dotfiles](https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/)
+*Dec 17, 2026*
 
-Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new repositories. Git has traditionally used the SHA-1 hash algorithm to identify objects.
+You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessions, no matter which client you use to start them, including github.com and GitHub Mobile. Previously, customizations saved in your ~/.copilot directory were only available locally.
 
-### [Connect Azure DevOps, Trello, Cypress, and more to Copilot](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/)
-*Dec 3, 2026*
+### [GitHub Code Quality checks billing before you enable it](https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/)
+*Dec 17, 2026*
 
-You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you can already connect, like Slack, Figma, and Sentry. To see the full list, open Customize in the Copilot app or browse the Copilot customization page.
+On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existing settings unchanged. On GitHub Free, Code Quality now skips CodeQL scans on private or internal repositories.
 
-### [Copilot code review: Dependency vulnerability and license compliance scans](https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/)
-*Dec 3, 2026*
+### [Secret risk assessments now show enterprise public leaks](https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/)
+*Dec 17, 2026*
 
-Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. They're available to Copilot Pro, Pro+, Max, Business, and Enterprise plans, and add to the AI credits a review uses.
+You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is generally available to GitHub Enterprise Cloud customers, helping you understand your exposure and decide what to do next.
 
 ---
 
 ## Last 30 Days
 
-### [GitHub Copilot server-to-server authentication is now generally available](https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/)
-*Dec 3, 2026*
+### [Rerun checks and manage reviews from pull request Overview](https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/)
+*Dec 17, 2026*
 
-Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-lived GitHub App installation tokens to make requests on behalf of an organization without relying on a signed-in user’s credentials.
+You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. You can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks, open the menu next to the failed check, and select Re-run job.
 
-### [Billing usage report API limited to the past 24 months](https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/)
-*Dec 2, 2026*
+### [Corrected VS Code agent counts in Copilot usage metrics](https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/)
+*Dec 17, 2026*
 
-Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the AI credit and premium request usage reports. This affects users and organizations on all plans, and enterprises on GitHub Enterprise Cloud, including those with data residency.
+We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Before the fix, each VS Code agent edit was counted twice: once under the agent_edit feature and again under chat_panel_agent_mode.
 
-### [pull_request_target enforcement begins December 2](https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/)
-*Dec 2, 2026*
+### [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/)
+*Dec 17, 2026*
 
-Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly allows them. This is a reminder of the change we announced on November 2. The enforcement date hasn't changed.
+GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered:
+GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose.
 
-### [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
-*Dec 2, 2026*
+### [GitHub Copilot is now generally available in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/)
+*Dec 16, 2026*
 
-GitHub outlines how to combine code scanning, Copilot code review, and broader security analysis to assess AI-authored changes. The article follows a change from the agent session through its pull request and the wider codebase, showing how to investigate findings and apply fixes.
+With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities into your native Xcode workflow, helping you write code, explore your codebase, and make changes across files. The existing GitHub Copilot for Xcode extension remains available as a separate option.
 
-### [Usage reports now include a user ID column](https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/)
-*Dec 2, 2026*
+### [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/)
+*Dec 16, 2026*
 
-The new `user_id` field helps teams identify usage from deleted accounts, follow users after username changes, and match report rows with audit-log events. It appears in detailed usage, AI usage, and premium request reports, shifting every column after `username` one position to the right. Update scripts to read fields by header instead of fixed column positions.
+You use skills to get GitHub Copilot to handle your recurring tasks. But how do you know a skill actually gets every part of the job right, with different inputs and different models? It runs your task and compares the results to what you expect.
 
-### [Per-model token breakdown in the AI usage REST API](https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/)
-*Dec 2, 2026*
+### [Enterprise teams now support up to 15,000 members](https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/)
+*Dec 16, 2026*
 
-The enterprise, organization, and user AI-credit usage endpoints now return per-model input, output, image, and cache token counts. The fields use the same definitions as the AI usage report and respect existing filters, making it easier to build token-level usage dashboards without downloading a report.
+You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,000 to 15,000 members for all enterprise teams, with no special exception needed. You can still assign each team to up to 1,000 organizations.
 
-### [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
-*Nov 30, 2026*
+### [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/)
+*Dec 16, 2026*
 
-This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.
+Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, you've been able to opt in to expiring tokens. GitHub CLI automatically refreshes them when needed, so you can stay signed in while limiting how long a leaked access token can be used.
 
-### [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
-*Nov 30, 2026*
+### [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
+*Dec 15, 2026*
 
-Agents are writing more of our code every day, and every pull request still needs a review before it merges. Human reviewers can’t read every line of that growing volume, so teams are using AI to help. An AI reviewer has to clear a hard bar, though.
+In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Here's what we found and how we measured it. Instead of picking the same model for every task in a long coding session, Copilot Fusion decides and orchestrates which models to call and when. Sometimes one model can handle the whole task.
 
-### [Automation And More In Github Copilot For Jetbrains](https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains)
-*Nov 30, 2026*
+### [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/)
+*Dec 10, 2026*
 
-This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. You can now create automated tasks in Copilot for JetBrains and run them on a regular schedule.
+We continue to share monthly updates on the work behind GitHub's availability and reliability. The short version of November: Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region. Incidents in mid-November and early December showed that we still have to find and remove the new limits that come with new infrastructure.
 
-### [Claude Opus 4 8 Fast Deprecated On November 30 2026](https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026)
-*Nov 30, 2026*
+### [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
+*Dec 10, 2026*
 
-GitHub deprecated Claude Opus 4.8 (fast) across Copilot Chat, inline edits, ask and agent modes, and code completions on November 30, 2026. The change follows Anthropic's decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker.
+GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. Our goal is to be factual and transparent about the incident while avoiding speculation beyond the evidence available to us.
 
 ---
 
