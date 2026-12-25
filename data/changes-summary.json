@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T07:08:15.329821+00:00",
+  "generated_at": "2026-12-25T07:09:17.499979+00:00",
   "has_changes": true,
-  "total_changes": 19,
+  "total_changes": 14,
   "docs": {
     "changed": [],
     "new": [],
@@ -24,121 +24,91 @@
     "deleted": []
   },
   "blog": {
-    "new_count": 19,
+    "new_count": 14,
     "new_posts": [
       {
-        "title": "Corrected VS Code agent counts in Copilot usage metrics",
-        "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-        "date": "2026-12-18T00:58:37Z",
-        "summary": "<p>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.</p>\n<p>The "
+        "title": "Automations cron trigger and more in Copilot for JetBrains",
+        "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+        "date": "2026-12-24T19:35:18Z",
+        "summary": "<p>This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets"
       },
       {
-        "title": "GitHub Copilot app versions now available in the usage metrics API",
-        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-        "date": "2026-12-18T00:46:43Z",
-        "summary": "<p>You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-17-copilot-app-ve"
+        "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+        "date": "2026-12-23T18:35:45Z",
+        "summary": "<p>This update expands secret scanning's detection coverage:</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/\">Secret scann"
       },
       {
-        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-        "date": "2026-12-17T23:34:10Z",
-        "summary": "<p>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.</p>\n<p>The post "
+        "title": "Secret scanning adds a detector for Confluent",
+        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+        "date": "2026-12-22T17:07:53Z",
+        "summary": "<p>This update expands secret scanning's detection coverage:</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/\">Secret scanning adds "
       },
       {
-        "title": "List GitHub Code Quality findings with the GitHub MCP server",
-        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-        "date": "2026-12-17T21:38:38Z",
-        "summary": "<p>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first"
+        "title": "Public monitoring adds alerts for generic patterns",
+        "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+        "date": "2026-12-22T17:03:34Z",
+        "summary": "<p>In your enterprise’s &quot;Public monitoring&quot; view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.</p>\n<p>The"
       },
       {
-        "title": "Rerun checks and manage reviews from pull request Overview",
-        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
-        "date": "2026-12-17T20:17:50Z",
-        "summary": "<p>You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-17-pull-request-overview-p"
+        "title": "What if your data analytics agent can learn in between requests?",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "date": "2026-12-22T16:00:00Z",
+        "summary": "<p>This is a first step toward a self-improving analytics agent.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned"
       },
       {
-        "title": "Customize GitHub Copilot in the cloud with dotfiles",
-        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-        "date": "2026-12-17T17:45:23Z",
-        "summary": "<p>You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud ses"
+        "title": "Email notification fixes on github.com",
+        "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+        "date": "2026-12-21T22:29:48Z",
+        "summary": "<p>We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the &quot;Pull Request pushes&quot; email setting.</p>\n<p>The post <a href=\"https://blog"
       },
       {
-        "title": "Secret risk assessments now show enterprise public leaks",
-        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
-        "date": "2026-12-17T16:46:51Z",
-        "summary": "<p>You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature "
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+        "date": "2026-12-21T22:00:36Z",
+        "summary": "<p>Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-2"
       },
       {
-        "title": "GitHub Code Quality checks billing before you enable it",
-        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
-        "date": "2026-12-17T16:20:31Z",
-        "summary": "<p>On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves exis"
+        "title": "Issue timeline preview on by default and draft issue status",
+        "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+        "date": "2026-12-21T18:07:50Z",
+        "summary": "<p>The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key up"
       },
       {
-        "title": "GitHub Copilot is now generally available in Xcode",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-        "date": "2026-12-17T01:09:56Z",
-        "summary": "<p>With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities i"
+        "title": "Highlights from Git 2.98",
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "date": "2026-12-21T17:30:16Z",
+        "summary": "<p>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</p>\n<p>The post <a href=\"http"
       },
       {
-        "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-        "date": "2026-12-16T21:58:26Z",
-        "summary": "<p>Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October,"
+        "title": "These are the Copilot skills GitHub employees use every day",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "date": "2026-12-21T16:00:00Z",
+        "summary": "<p>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-cop"
       },
       {
-        "title": "Enterprise teams now support up to 15,000 members",
-        "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-        "date": "2026-12-16T21:24:56Z",
-        "summary": "<p>You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,"
+        "title": "GPT-Ada is now in private preview for GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+        "date": "2026-12-21T14:43:59Z",
+        "summary": "<p>OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-pri"
       },
       {
-        "title": "How to use evals to make GitHub Copilot more effective",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-        "date": "2026-12-16T17:31:44Z",
-        "summary": "<p>This step-by-step guide will help you make and improve the skills you use every day.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilo"
+        "title": "Code scanning webhook for completed SARIF uploads",
+        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+        "date": "2026-12-21T08:46:08Z",
+        "summary": "<p>You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether i"
       },
       {
-        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-        "date": "2026-12-15T16:00:00Z",
-        "summary": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.gith"
+        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+        "date": "2026-12-18T19:18:01Z",
+        "summary": "<p>As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).</p>\n"
       },
       {
-        "title": "Update on the May 2026 GitHub security incident",
-        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-        "date": "2026-12-10T22:01:44Z",
-        "summary": "<p>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.</p>\n<p>The post <a href=\"https://blog.github.com/security/update-on-the-m"
-      },
-      {
-        "title": "GitHub availability report: November 2026",
-        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-        "date": "2026-12-10T01:36:41Z",
-        "summary": "<p>In November, we experienced five incidents that resulted in degraded performance across GitHub services.</p>\n<p>The post <a href=\"https://blog.github.com/news-insights/company-news/github-availabil"
-      },
-      {
-        "title": "Creative coding from algoraves to quantum computing",
-        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-        "date": "2026-12-09T18:29:37Z",
-        "summary": "<p>We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/gener"
-      },
-      {
-        "title": "12 years of the GitHub Security Bug Bounty program",
-        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-        "date": "2026-12-09T17:01:50Z",
-        "summary": "<p>2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplish"
-      },
-      {
-        "title": "Secure your repository in two minutes with gh secure",
-        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-        "date": "2026-12-08T20:06:26Z",
-        "summary": "<p>Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass.</p>\n<p>The post <a href=\"https://blog.github.com/security/secure-your-rep"
-      },
-      {
-        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-        "date": "2026-12-07T16:54:29Z",
-        "summary": "<p>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent I"
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "date": "2026-12-18T16:00:00Z",
+        "summary": "<p>Learn how to configure options in the advanced setup and add custom CodeQL queries.</p>\n<p>The post <a href=\"https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/\">Adding "
       }
     ]
   },
@@ -150,89 +120,95 @@
     "new_count": 0,
     "new_trainings": []
   },
-  "summary_text": "Changes detected on December 18, 2026:\n\n📝 Blog Posts: 19 new articles\n  - \"Corrected VS Code agent counts in Copilot usage metrics\" (2026-12-18)\n  - \"GitHub Copilot app versions now available in the usage metrics API\" (2026-12-18)\n  - \"How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day\" (2026-12-17)\n  - \"List GitHub Code Quality findings with the GitHub MCP server\" (2026-12-17)\n  - \"Rerun checks and manage reviews from pull request Overview\" (2026-12-17)\n\nTotal: 19 changes detected",
+  "summary_text": "Changes detected on December 25, 2026:\n\n📝 Blog Posts: 14 new articles\n  - \"Automations cron trigger and more in Copilot for JetBrains\" (2026-12-24)\n  - \"Secret scanning adds CrowdStrike and GoDaddy detectors\" (2026-12-23)\n  - \"Secret scanning adds a detector for Confluent\" (2026-12-22)\n  - \"Public monitoring adds alerts for generic patterns\" (2026-12-22)\n  - \"What if your data analytics agent can learn in between requests?\" (2026-12-22)\n\nTotal: 14 changes detected",
   "whats_new_7_days": {
     "period": "Last 7 days",
-    "total_changes": 13,
+    "total_changes": 14,
     "new_docs": [],
     "new_blog_posts": [
       {
-        "title": "Corrected VS Code agent counts in Copilot usage metrics",
-        "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-        "date": "2026-12-18T00:58:37Z",
-        "summary": "<p>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.</p>\n<p>The "
+        "title": "Automations cron trigger and more in Copilot for JetBrains",
+        "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+        "date": "2026-12-24T19:35:18Z",
+        "summary": "<p>This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets"
       },
       {
-        "title": "GitHub Copilot app versions now available in the usage metrics API",
-        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-        "date": "2026-12-18T00:46:43Z",
-        "summary": "<p>You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-17-copilot-app-ve"
+        "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+        "date": "2026-12-23T18:35:45Z",
+        "summary": "<p>This update expands secret scanning's detection coverage:</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/\">Secret scann"
       },
       {
-        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-        "date": "2026-12-17T23:34:10Z",
-        "summary": "<p>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.</p>\n<p>The post "
+        "title": "Secret scanning adds a detector for Confluent",
+        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+        "date": "2026-12-22T17:07:53Z",
+        "summary": "<p>This update expands secret scanning's detection coverage:</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/\">Secret scanning adds "
       },
       {
-        "title": "List GitHub Code Quality findings with the GitHub MCP server",
-        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-        "date": "2026-12-17T21:38:38Z",
-        "summary": "<p>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first"
+        "title": "Public monitoring adds alerts for generic patterns",
+        "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+        "date": "2026-12-22T17:03:34Z",
+        "summary": "<p>In your enterprise’s &quot;Public monitoring&quot; view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.</p>\n<p>The"
       },
       {
-        "title": "Rerun checks and manage reviews from pull request Overview",
-        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
-        "date": "2026-12-17T20:17:50Z",
-        "summary": "<p>You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-17-pull-request-overview-p"
+        "title": "What if your data analytics agent can learn in between requests?",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "date": "2026-12-22T16:00:00Z",
+        "summary": "<p>This is a first step toward a self-improving analytics agent.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned"
       },
       {
-        "title": "Customize GitHub Copilot in the cloud with dotfiles",
-        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-        "date": "2026-12-17T17:45:23Z",
-        "summary": "<p>You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud ses"
+        "title": "Email notification fixes on github.com",
+        "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+        "date": "2026-12-21T22:29:48Z",
+        "summary": "<p>We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the &quot;Pull Request pushes&quot; email setting.</p>\n<p>The post <a href=\"https://blog"
       },
       {
-        "title": "Secret risk assessments now show enterprise public leaks",
-        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
-        "date": "2026-12-17T16:46:51Z",
-        "summary": "<p>You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature "
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+        "date": "2026-12-21T22:00:36Z",
+        "summary": "<p>Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-2"
       },
       {
-        "title": "GitHub Code Quality checks billing before you enable it",
-        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
-        "date": "2026-12-17T16:20:31Z",
-        "summary": "<p>On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves exis"
+        "title": "Issue timeline preview on by default and draft issue status",
+        "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+        "date": "2026-12-21T18:07:50Z",
+        "summary": "<p>The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key up"
       },
       {
-        "title": "GitHub Copilot is now generally available in Xcode",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-        "date": "2026-12-17T01:09:56Z",
-        "summary": "<p>With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities i"
+        "title": "Highlights from Git 2.98",
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "date": "2026-12-21T17:30:16Z",
+        "summary": "<p>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</p>\n<p>The post <a href=\"http"
       },
       {
-        "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-        "date": "2026-12-16T21:58:26Z",
-        "summary": "<p>Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October,"
+        "title": "These are the Copilot skills GitHub employees use every day",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "date": "2026-12-21T16:00:00Z",
+        "summary": "<p>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-cop"
       },
       {
-        "title": "Enterprise teams now support up to 15,000 members",
-        "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-        "date": "2026-12-16T21:24:56Z",
-        "summary": "<p>You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,"
+        "title": "GPT-Ada is now in private preview for GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+        "date": "2026-12-21T14:43:59Z",
+        "summary": "<p>OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.</p>\n<p>The post <a href=\"https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-pri"
       },
       {
-        "title": "How to use evals to make GitHub Copilot more effective",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-        "date": "2026-12-16T17:31:44Z",
-        "summary": "<p>This step-by-step guide will help you make and improve the skills you use every day.</p>\n<p>The post <a href=\"https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilo"
+        "title": "Code scanning webhook for completed SARIF uploads",
+        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+        "date": "2026-12-21T08:46:08Z",
+        "summary": "<p>You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether i"
       },
       {
-        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-        "date": "2026-12-15T16:00:00Z",
-        "summary": "<p>In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://blog.gith"
+        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+        "date": "2026-12-18T19:18:01Z",
+        "summary": "<p>As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).</p>\n"
+      },
+      {
+        "title": "Adding custom CodeQL queries to Code Scanning",
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+        "date": "2026-12-18T16:00:00Z",
+        "summary": "<p>Learn how to configure options in the advanced setup and add custom CodeQL queries.</p>\n<p>The post <a href=\"https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/\">Adding "
       }
     ],
     "new_videos": []
