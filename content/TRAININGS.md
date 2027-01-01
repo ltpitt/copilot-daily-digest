@@ -1,6 +1,6 @@
 # GitHub Copilot Trainings & Certifications
 
-> **Last Updated**: December 18, 2026
+> **Last Updated**: January 01, 2027
 
 Master GitHub Copilot with these official courses, certifications, and curated learning paths.
 
